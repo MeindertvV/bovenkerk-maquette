@@ -1,0 +1,97 @@
+nummer;naam;plaat;breedte_mm;hoogte_mm
+001;mansard NW;2;111.9;27.2
+002;mansard ZO;2;111.9;27.2
+003;mansard ZW strook 1;2;57.2;27.2
+004;mansard ZW strook 2;2;10.1;27.2
+005;mansard ZW strook 3;2;10.1;27.2
+006;mansard ZW strook 4;2;10.1;27.2
+007;mansard ZW strook 5;2;10.1;27.2
+008;mansard ZW strook 6;2;41.2;27.2
+009;mansard NO strook 1;2;57.2;27.2
+010;mansard NO strook 2;2;10.1;27.2
+011;mansard NO strook 3;2;27.2;10.1
+012;mansard NO strook 4;2;27.2;10.1
+013;mansard NO strook 5;2;10.1;27.2
+014;mansard NO strook 6;2;27.2;41.2
+015;dakkapel NO 1 wang W;2;25.2;8.8
+016;dakkapel NO 1 wang O;2;23.4;9.5
+017;dakkapel NO 2 wang W;2;23.4;9.5
+018;dakkapel NO 2 wang O;2;23.4;9.5
+019;dakkapel NO 3 wang W;2;25.2;8.8
+020;dakkapel NO 3 wang O;2;23.4;9.5
+021;dakkapel NO 4 wang W;2;9.5;23.4
+022;dakkapel NO 4 wang O;2;23.4;9.5
+023;dakkapel NO 5 wang W;2;23.4;9.5
+024;dakkapel NO 5 wang O;2;23.4;9.5
+025;dakkapel ZW 1 wang W;2;25.2;8.8
+026;dakkapel ZW 1 wang O;2;23.4;9.5
+027;dakkapel ZW 2 wang W;2;23.4;9.5
+028;dakkapel ZW 2 wang O;2;25.2;8.8
+029;dakkapel ZW 3 wang W;2;23.4;9.5
+030;dakkapel ZW 3 wang O;2;25.2;8.8
+031;dakkapel ZW 4 wang W;2;23.4;9.5
+032;dakkapel ZW 4 wang O;2;9.5;23.4
+033;dakkapel ZW 5 wang W;2;23.4;9.5
+034;dakkapel ZW 5 wang O;2;23.4;9.5
+035;dekplaat;1;112.0;185.0
+036;grondplaat;1;223.0;268.0
+037;zaal zuidwestmuur;2;198.0;35.0
+038;zaal noordwestmuur;1;112.0;35.0
+039;zaal noordoostmuur;2;35.0;198.0
+040;zaal zuidoostmuur;2;112.0;35.0
+041;dakkapel NO 1 voorkant;2;26.5;16.8
+042;dakkapel NO 2 voorkant;2;26.5;16.8
+043;dakkapel NO 3 voorkant;2;26.5;16.8
+044;dakkapel NO 4 voorkant;2;26.5;16.8
+045;dakkapel NO 5 voorkant;2;26.5;16.8
+046;dakkapel ZW 1 voorkant;2;26.5;16.8
+047;dakkapel ZW 2 voorkant;2;26.5;16.8
+048;dakkapel ZW 3 voorkant;2;26.5;16.8
+049;dakkapel ZW 4 voorkant;2;16.8;26.5
+050;dakkapel ZW 5 voorkant;2;26.5;16.8
+051;kapspant 1;2;106.8;32.5
+052;kapspant 2;2;106.8;32.5
+053;kapspant noordwest;2;25.9;32.5
+054;kapspant zuidoost;2;33.9;32.5
+055;aanbouw zuidwest;2;54.0;35.0
+056;aanbouw zuidoost;1;35.0;207.0
+057;aanbouw noordoost;2;35.0;82.0
+058;aanbouw portaalwand;1;35.0;15.0
+059;aanbouw entreegevel;1;115.0;35.0
+060;aanbouw noordwest 1;2;24.0;35.0
+061;aanbouw raamgevel;2;35.0;33.0
+062;aanbouw noordwest 2;1;35.0;56.0
+063;dak aanbouw zuidoost;2;207.0;54.0
+064;dak aanbouw noordoost;2;92.0;170.0
+065;podium voorkant;2;13.0;30.0
+066;podium zijkant zuidwest;2;13.0;12.0
+067;podium zijkant noordoost;2;13.0;12.0
+068;podium vloer;2;30.0;15.0
+069;preekstoel;1;14.0;18.0
+070;wit paneel;2;12.0;18.0
+071;orgel front;1;36.0;18.0
+072;orgel zijkant zuidwest;1;9.0;36.0
+073;orgel zijkant noordoost;1;9.0;36.0
+074;orgel kap;2;12.0;18.0
+075;orgelbank;1;11.0;8.0
+076;bank 01;1;12.0;65.0
+077;bank 02;1;12.0;65.0
+078;bank 03;1;12.0;65.0
+079;bank 04;1;65.0;12.0
+080;bank 05;1;65.0;12.0
+081;bank 06;1;65.0;12.0
+082;bank 07;2;65.0;12.0
+083;bank 08;2;65.0;12.0
+084;bank 09;2;65.0;12.0
+085;bank 10;2;12.0;65.0
+086;bank 11;2;65.0;12.0
+087;bank 12;2;12.0;65.0
+088;bank 13;2;65.0;12.0
+089;bank 14;2;12.0;65.0
+090;bank 15;2;12.0;65.0
+091;kerkenraadsbank 1;2;18.0;12.0
+092;kerkenraadsbank 2;2;12.0;18.0
+093;pijler 1;2;6.0;48.0
+094;pijler 2;2;48.0;6.0
+095;pijler 3;2;48.0;6.0
+PROEF;proefstrook sleuven 2.7-3.2;1;74;16

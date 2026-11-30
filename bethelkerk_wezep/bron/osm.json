@@ -1,0 +1,233 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-25T10:13:50Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2765228356,
+  "lat": 52.4621530,
+  "lon": 6.0029169,
+  "tags": {
+    "addr:city": "Wezep",
+    "addr:housenumber": "3",
+    "addr:postcode": "8091VW",
+    "addr:street": "Azaleastraat",
+    "source": "BAG",
+    "source:date": "2014-03-24"
+  }
+},
+{
+  "type": "node",
+  "id": 2765228871,
+  "lat": 52.4627223,
+  "lon": 6.0009787,
+  "tags": {
+    "addr:city": "Wezep",
+    "addr:housenumber": "4",
+    "addr:postcode": "8091VW",
+    "addr:street": "Azaleastraat",
+    "source": "BAG",
+    "source:date": "2014-03-24"
+  }
+},
+{
+  "type": "node",
+  "id": 2765229319,
+  "lat": 52.4621904,
+  "lon": 6.0028361,
+  "tags": {
+    "addr:city": "Wezep",
+    "addr:housenumber": "5",
+    "addr:postcode": "8091VW",
+    "addr:street": "Azaleastraat",
+    "source": "BAG",
+    "source:date": "2014-03-24"
+  }
+},
+{
+  "type": "node",
+  "id": 2765230108,
+  "lat": 52.4622276,
+  "lon": 6.0027552,
+  "tags": {
+    "addr:city": "Wezep",
+    "addr:housenumber": "7",
+    "addr:postcode": "8091VW",
+    "addr:street": "Azaleastraat",
+    "source": "BAG",
+    "source:date": "2014-03-24"
+  }
+},
+{
+  "type": "way",
+  "id": 257212835,
+  "center": {
+    "lat": 52.4654246,
+    "lon": 5.9951321
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "denomination": "reformed",
+    "name": "Noorderlicht",
+    "operator": "Nederlandse Gereformeerde Kerken",
+    "operator:abbr": "NGK",
+    "operator:wikidata": "Q110945351",
+    "ref:bag": "0269100000010045",
+    "religion": "christian",
+    "source": "BAG",
+    "source:date": "2013-11-26",
+    "start_date": "1970",
+    "website": "https://noorderlichtwezep.nl/"
+  }
+},
+{
+  "type": "way",
+  "id": 257215141,
+  "center": {
+    "lat": 52.4638557,
+    "lon": 6.0073547
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "church",
+    "denomination": "protestant",
+    "name": "Vredeskerk (PKN)",
+    "operator": "Protestantse Kerk in Nederland",
+    "operator:abbr": "PKN",
+    "operator:wikidata": "Q391951",
+    "ref:bag": "0269100000014825",
+    "religion": "christian",
+    "source": "BAG",
+    "source:date": "2013-11-26",
+    "start_date": "1989",
+    "website": "https://www.hervormdwezep.nl"
+  }
+},
+{
+  "type": "way",
+  "id": 271568334,
+  "center": {
+    "lat": 52.4626918,
+    "lon": 6.0009772
+  },
+  "tags": {
+    "addr:city": "Wezep",
+    "addr:housenumber": "4",
+    "addr:postcode": "8091VW",
+    "addr:street": "Azaleastraat",
+    "amenity": "place_of_worship",
+    "baby_feeding": "room",
+    "building": "yes",
+    "denomination": "reformed",
+    "description": "Hersteld Hervormde Gemeente",
+    "name": "Bethelkerk",
+    "operator": "Hersteld Hervormde Kerk",
+    "operator:abbr": "HHK",
+    "operator:wikidata": "Q1250512",
+    "ref:bag": "0269100000011961",
+    "religion": "christian",
+    "service_times": "Su 09:30,14:30",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1976",
+    "website": "https://hhgwezep.nl/"
+  }
+},
+{
+  "type": "way",
+  "id": 271568491,
+  "center": {
+    "lat": 52.4632601,
+    "lon": 5.9933613
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "church",
+    "denomination": "protestant",
+    "name": "Dorpskerk",
+    "operator": "Protestantse Kerk in Nederland",
+    "operator:abbr": "PKN",
+    "operator:wikidata": "Q391951",
+    "ref:bag": "0269100000009573",
+    "religion": "christian",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1862"
+  }
+},
+{
+  "type": "way",
+  "id": 271568931,
+  "center": {
+    "lat": 52.4634978,
+    "lon": 5.9951573
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "church",
+    "denomination": "reformed",
+    "name": "De Morgenster",
+    "operator": "Nederlandse Gereformeerde Kerken",
+    "operator:abbr": "NGK",
+    "operator:wikidata": "Q110945351",
+    "ref:bag": "0269100000010033",
+    "religion": "christian",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1939",
+    "website": "https://ngk-wezep.nl/"
+  }
+},
+{
+  "type": "way",
+  "id": 271580957,
+  "center": {
+    "lat": 52.4623804,
+    "lon": 5.9912634
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "church",
+    "denomination": "protestant",
+    "name": "Pauluskerk",
+    "operator": "Protestantse Kerk in Nederland",
+    "operator:abbr": "PKN",
+    "operator:wikidata": "Q391951",
+    "ref:bag": "0269100000009087",
+    "religion": "christian",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1970"
+  }
+},
+{
+  "type": "way",
+  "id": 785520325,
+  "center": {
+    "lat": 52.4618426,
+    "lon": 5.9955966
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "church",
+    "denomination": "protestant",
+    "name": "Kruiskerk",
+    "operator": "Protestantse Kerk in Nederland",
+    "operator:abbr": "PKN",
+    "operator:wikidata": "Q391951",
+    "ref:bag": "0269100000010151",
+    "religion": "christian",
+    "source": "BAG",
+    "source:date": "2020-03-29",
+    "start_date": "1968"
+  }
+}
+
+  ]
+}

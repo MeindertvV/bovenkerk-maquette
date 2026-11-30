@@ -1,0 +1,50 @@
+[
+ {
+  "nr": "01",
+  "titel": "Vanaf de kruising Spireastraat/Azaleastraat (noordhoek)",
+  "foto": "01_noordhoek.jpg",
+  "breedte": 1772,
+  "hoogte": 1181,
+  "camera": {
+   "target": [
+    129.15,
+    106.287,
+    22.424
+   ],
+   "yaw": 2.48671,
+   "pitch": -0.01378,
+   "distance": 442.631,
+   "fov": 0.6
+  },
+  "afwijking_px": 13.7,
+  "camera_m": [
+   -14.0,
+   45.7,
+   1.6
+  ]
+ },
+ {
+  "nr": "02",
+  "titel": "Vanaf de Azaleastraat (oosten)",
+  "foto": "02_azaleastraat.jpg",
+  "breedte": 1024,
+  "hoogte": 683,
+  "camera": {
+   "target": [
+    122.547,
+    108.05,
+    41.109
+   ],
+   "yaw": 3.82498,
+   "pitch": -0.08621,
+   "distance": 289.236,
+   "fov": 0.75178
+  },
+  "afwijking_px": 9.6,
+  "camera_m": [
+   30.4,
+   33.2,
+   1.6
+  ]
+ }
+]

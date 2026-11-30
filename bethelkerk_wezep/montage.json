@@ -1,0 +1,1211 @@
+{
+ "volgorde": [
+  {
+   "unit": "Kerkzaal",
+   "codes": [
+    "037",
+    "038",
+    "039",
+    "040"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 3.0
+  },
+  {
+   "unit": "Aanbouw",
+   "codes": [
+    "055",
+    "056",
+    "057",
+    "058",
+    "059",
+    "060",
+    "061",
+    "062"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 36.0
+  },
+  {
+   "unit": "095 pijler 3",
+   "codes": [
+    "095"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 36.0
+  },
+  {
+   "unit": "094 pijler 2",
+   "codes": [
+    "094"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "093 pijler 1",
+   "codes": [
+    "093"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "075 orgelbank",
+   "codes": [
+    "075"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "092 kerkenraadsbank 2",
+   "codes": [
+    "092"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "091 kerkenraadsbank 1",
+   "codes": [
+    "091"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "090 bank 15",
+   "codes": [
+    "090"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "089 bank 14",
+   "codes": [
+    "089"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "088 bank 13",
+   "codes": [
+    "088"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "087 bank 12",
+   "codes": [
+    "087"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "086 bank 11",
+   "codes": [
+    "086"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "085 bank 10",
+   "codes": [
+    "085"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "084 bank 09",
+   "codes": [
+    "084"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "083 bank 08",
+   "codes": [
+    "083"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "082 bank 07",
+   "codes": [
+    "082"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "081 bank 06",
+   "codes": [
+    "081"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "080 bank 05",
+   "codes": [
+    "080"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "079 bank 04",
+   "codes": [
+    "079"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "078 bank 03",
+   "codes": [
+    "078"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "077 bank 02",
+   "codes": [
+    "077"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "076 bank 01",
+   "codes": [
+    "076"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "067 podium zijkant noordoost",
+   "codes": [
+    "067"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "066 podium zijkant zuidwest",
+   "codes": [
+    "066"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "065 podium voorkant",
+   "codes": [
+    "065"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "068 podium vloer",
+   "codes": [
+    "068"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 38.0
+  },
+  {
+   "unit": "069 preekstoel",
+   "codes": [
+    "069"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "070 wit paneel",
+   "codes": [
+    "070"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 39.0
+  },
+  {
+   "unit": "073 orgel zijkant noordoost",
+   "codes": [
+    "073"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "072 orgel zijkant zuidwest",
+   "codes": [
+    "072"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "071 orgel front",
+   "codes": [
+    "071"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 49.0
+  },
+  {
+   "unit": "074 orgel kap",
+   "codes": [
+    "074"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 15.0
+  },
+  {
+   "unit": "064 dak aanbouw noordoost",
+   "codes": [
+    "064"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 16.0
+  },
+  {
+   "unit": "063 dak aanbouw zuidoost",
+   "codes": [
+    "063"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 16.0
+  },
+  {
+   "unit": "Kap",
+   "codes": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030",
+    "031",
+    "032",
+    "033",
+    "034",
+    "035",
+    "041",
+    "042",
+    "043",
+    "044",
+    "045",
+    "046",
+    "047",
+    "048",
+    "049",
+    "050",
+    "051",
+    "052",
+    "053",
+    "054"
+   ],
+   "richting": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "afstand": 20.0
+  }
+ ],
+ "vast": [],
+ "subassemblages": {
+  "Kerkzaal": {
+   "basis": "037 zaal zuidwestmuur",
+   "volgorde": [
+    {
+     "unit": "040 zaal zuidoostmuur",
+     "codes": [
+      "040"
+     ],
+     "richting": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "afstand": 3.0
+    },
+    {
+     "unit": "039 zaal noordoostmuur",
+     "codes": [
+      "039"
+     ],
+     "richting": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "afstand": 199.0
+    },
+    {
+     "unit": "038 zaal noordwestmuur",
+     "codes": [
+      "038"
+     ],
+     "richting": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "afstand": 3.0
+    }
+   ],
+   "vast": []
+  },
+  "Aanbouw": {
+   "basis": "056 aanbouw zuidoost",
+   "volgorde": [
+    {
+     "unit": "062 aanbouw noordwest 2",
+     "codes": [
+      "062"
+     ],
+     "richting": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "afstand": 0.5
+    },
+    {
+     "unit": "061 aanbouw raamgevel",
+     "codes": [
+      "061"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 42.0
+    },
+    {
+     "unit": "060 aanbouw noordwest 1",
+     "codes": [
+      "060"
+     ],
+     "richting": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "afstand": 36.0
+    },
+    {
+     "unit": "059 aanbouw entreegevel",
+     "codes": [
+      "059"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 18.0
+    },
+    {
+     "unit": "058 aanbouw portaalwand",
+     "codes": [
+      "058"
+     ],
+     "richting": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "afstand": 36.0
+    },
+    {
+     "unit": "057 aanbouw noordoost",
+     "codes": [
+      "057"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 3.0
+    },
+    {
+     "unit": "055 aanbouw zuidwest",
+     "codes": [
+      "055"
+     ],
+     "richting": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "afstand": 225.0
+    }
+   ],
+   "vast": []
+  },
+  "Kap": {
+   "basis": "035 dekplaat",
+   "volgorde": [
+    {
+     "unit": "054 kapspant zuidoost",
+     "codes": [
+      "054"
+     ],
+     "richting": [
+      -0.0,
+      -0.0,
+      -1.0
+     ],
+     "afstand": 3.0
+    },
+    {
+     "unit": "053 kapspant noordwest",
+     "codes": [
+      "053"
+     ],
+     "richting": [
+      -0.0,
+      -0.0,
+      -1.0
+     ],
+     "afstand": 33.5
+    },
+    {
+     "unit": "052 kapspant 2",
+     "codes": [
+      "052"
+     ],
+     "richting": [
+      -0.0,
+      -0.0,
+      -1.0
+     ],
+     "afstand": 33.5
+    },
+    {
+     "unit": "051 kapspant 1",
+     "codes": [
+      "051"
+     ],
+     "richting": [
+      -0.0,
+      -0.0,
+      -1.0
+     ],
+     "afstand": 33.5
+    },
+    {
+     "unit": "050 dakkapel ZW 5 voorkant",
+     "codes": [
+      "050"
+     ],
+     "richting": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "afstand": 3.0
+    },
+    {
+     "unit": "049 dakkapel ZW 4 voorkant",
+     "codes": [
+      "049"
+     ],
+     "richting": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "afstand": 3.0
+    },
+    {
+     "unit": "048 dakkapel ZW 3 voorkant",
+     "codes": [
+      "048"
+     ],
+     "richting": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "afstand": 3.0
+    },
+    {
+     "unit": "047 dakkapel ZW 2 voorkant",
+     "codes": [
+      "047"
+     ],
+     "richting": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "afstand": 3.0
+    },
+    {
+     "unit": "046 dakkapel ZW 1 voorkant",
+     "codes": [
+      "046"
+     ],
+     "richting": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "afstand": 3.0
+    },
+    {
+     "unit": "034 dakkapel ZW 5 wang O",
+     "codes": [
+      "034"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 113.0
+    },
+    {
+     "unit": "033 dakkapel ZW 5 wang W",
+     "codes": [
+      "033"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 113.0
+    },
+    {
+     "unit": "024 dakkapel NO 5 wang O",
+     "codes": [
+      "024"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 10.0
+    },
+    {
+     "unit": "023 dakkapel NO 5 wang W",
+     "codes": [
+      "023"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 10.0
+    },
+    {
+     "unit": "045 dakkapel NO 5 voorkant",
+     "codes": [
+      "045"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 3.0
+    },
+    {
+     "unit": "032 dakkapel ZW 4 wang O",
+     "codes": [
+      "032"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 113.0
+    },
+    {
+     "unit": "031 dakkapel ZW 4 wang W",
+     "codes": [
+      "031"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 113.0
+    },
+    {
+     "unit": "022 dakkapel NO 4 wang O",
+     "codes": [
+      "022"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 10.0
+    },
+    {
+     "unit": "021 dakkapel NO 4 wang W",
+     "codes": [
+      "021"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 10.0
+    },
+    {
+     "unit": "044 dakkapel NO 4 voorkant",
+     "codes": [
+      "044"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 3.0
+    },
+    {
+     "unit": "030 dakkapel ZW 3 wang O",
+     "codes": [
+      "030"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 113.0
+    },
+    {
+     "unit": "029 dakkapel ZW 3 wang W",
+     "codes": [
+      "029"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 113.0
+    },
+    {
+     "unit": "020 dakkapel NO 3 wang O",
+     "codes": [
+      "020"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 10.0
+    },
+    {
+     "unit": "019 dakkapel NO 3 wang W",
+     "codes": [
+      "019"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 10.0
+    },
+    {
+     "unit": "043 dakkapel NO 3 voorkant",
+     "codes": [
+      "043"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 3.0
+    },
+    {
+     "unit": "028 dakkapel ZW 2 wang O",
+     "codes": [
+      "028"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 113.0
+    },
+    {
+     "unit": "027 dakkapel ZW 2 wang W",
+     "codes": [
+      "027"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 113.0
+    },
+    {
+     "unit": "018 dakkapel NO 2 wang O",
+     "codes": [
+      "018"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 10.0
+    },
+    {
+     "unit": "017 dakkapel NO 2 wang W",
+     "codes": [
+      "017"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 10.0
+    },
+    {
+     "unit": "042 dakkapel NO 2 voorkant",
+     "codes": [
+      "042"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 3.0
+    },
+    {
+     "unit": "026 dakkapel ZW 1 wang O",
+     "codes": [
+      "026"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 113.0
+    },
+    {
+     "unit": "025 dakkapel ZW 1 wang W",
+     "codes": [
+      "025"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 113.0
+    },
+    {
+     "unit": "016 dakkapel NO 1 wang O",
+     "codes": [
+      "016"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 10.0
+    },
+    {
+     "unit": "015 dakkapel NO 1 wang W",
+     "codes": [
+      "015"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 10.0
+    },
+    {
+     "unit": "041 dakkapel NO 1 voorkant",
+     "codes": [
+      "041"
+     ],
+     "richting": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "afstand": 3.0
+    },
+    {
+     "unit": "014 mansard NO strook 6",
+     "codes": [
+      "014"
+     ],
+     "richting": [
+      0.0,
+      0.924,
+      0.383
+     ],
+     "afstand": 11.5
+    },
+    {
+     "unit": "013 mansard NO strook 5",
+     "codes": [
+      "013"
+     ],
+     "richting": [
+      0.0,
+      0.924,
+      0.383
+     ],
+     "afstand": 14.0
+    },
+    {
+     "unit": "012 mansard NO strook 4",
+     "codes": [
+      "012"
+     ],
+     "richting": [
+      0.0,
+      0.924,
+      0.383
+     ],
+     "afstand": 14.0
+    },
+    {
+     "unit": "011 mansard NO strook 3",
+     "codes": [
+      "011"
+     ],
+     "richting": [
+      0.0,
+      0.924,
+      0.383
+     ],
+     "afstand": 14.0
+    },
+    {
+     "unit": "010 mansard NO strook 2",
+     "codes": [
+      "010"
+     ],
+     "richting": [
+      0.0,
+      0.924,
+      0.383
+     ],
+     "afstand": 14.0
+    },
+    {
+     "unit": "009 mansard NO strook 1",
+     "codes": [
+      "009"
+     ],
+     "richting": [
+      0.0,
+      0.924,
+      0.383
+     ],
+     "afstand": 14.0
+    },
+    {
+     "unit": "008 mansard ZW strook 6",
+     "codes": [
+      "008"
+     ],
+     "richting": [
+      0.0,
+      -0.924,
+      0.383
+     ],
+     "afstand": 11.5
+    },
+    {
+     "unit": "007 mansard ZW strook 5",
+     "codes": [
+      "007"
+     ],
+     "richting": [
+      0.0,
+      -0.924,
+      0.383
+     ],
+     "afstand": 14.0
+    },
+    {
+     "unit": "006 mansard ZW strook 4",
+     "codes": [
+      "006"
+     ],
+     "richting": [
+      0.0,
+      -0.924,
+      0.383
+     ],
+     "afstand": 14.0
+    },
+    {
+     "unit": "005 mansard ZW strook 3",
+     "codes": [
+      "005"
+     ],
+     "richting": [
+      0.0,
+      -0.924,
+      0.383
+     ],
+     "afstand": 14.0
+    },
+    {
+     "unit": "004 mansard ZW strook 2",
+     "codes": [
+      "004"
+     ],
+     "richting": [
+      0.0,
+      -0.924,
+      0.383
+     ],
+     "afstand": 14.0
+    },
+    {
+     "unit": "003 mansard ZW strook 1",
+     "codes": [
+      "003"
+     ],
+     "richting": [
+      0.0,
+      -0.924,
+      0.383
+     ],
+     "afstand": 14.0
+    },
+    {
+     "unit": "002 mansard ZO",
+     "codes": [
+      "002"
+     ],
+     "richting": [
+      0.924,
+      0.0,
+      0.383
+     ],
+     "afstand": 11.5
+    },
+    {
+     "unit": "001 mansard NW",
+     "codes": [
+      "001"
+     ],
+     "richting": [
+      -0.924,
+      0.0,
+      0.383
+     ],
+     "afstand": 11.5
+    }
+   ],
+   "vast": []
+  }
+ }
+}

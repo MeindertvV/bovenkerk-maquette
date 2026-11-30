@@ -1,0 +1,109 @@
+nummer;naam;plaat;breedte_mm;hoogte_mm
+001;dak schip N;2;31.9;197.1
+002;dak schip Z;2;197.1;31.9
+003;dak koorsluiting;3;15.7;32.9
+004;dak koorsluiting (2);3;32.9;15.7
+005;dak koorsluiting (3);3;16.2;31.9
+006;dak transept W a;2;31.9;53.3
+007;dak transept W b;2;31.9;53.3
+008;dak transept O a;2;53.3;31.9
+009;dak transept O b;3;31.9;53.3
+010;dak transept N schild;3;33.3;37.4
+011;dak transept Z schild;3;31.9;39.0
+012;dak N zijbeuk 1a;3;42.0;18.2
+013;dak N zijbeuk 1b;3;42.0;14.7
+014;dak N zijbeuk 2a;3;14.7;42.0
+015;dak N zijbeuk 2b;3;42.0;14.7
+016;dak N zijbeuk 3a;3;42.0;14.7
+017;dak N zijbeuk 3b;3;42.0;14.7
+018;dak N zijbeuk 4a;3;14.7;42.0
+019;dak N zijbeuk 4b;3;14.7;42.0
+020;dak N zijbeuk 5a;1;22.6;62.5
+021;dak N zijbeuk 5b;3;62.5;22.6
+022;dak Z zijbeuk 1a;3;42.0;18.2
+023;dak Z zijbeuk 1b;3;14.7;42.0
+024;dak Z zijbeuk 2a;3;14.7;42.0
+025;dak Z zijbeuk 2b;3;42.0;14.7
+026;dak Z zijbeuk 3a;3;14.7;42.0
+027;dak Z zijbeuk 3b;3;42.0;14.7
+028;dak Z zijbeuk 4a;3;14.7;42.0
+029;dak Z zijbeuk 4b;3;14.7;42.0
+030;dak Z zijbeuk 5a;3;62.5;22.6
+031;dak Z zijbeuk 5b;3;62.5;22.6
+032;grondplaat;1;168.0;284.0
+033;toren dekplaat;3;39.0;39.0
+034;toren N;2;139.3;35.0
+035;toren Z;2;139.3;35.0
+036;toren W;2;35.0;136.3
+037;toren O;2;139.3;35.0
+038;spits naald W;2;46.1;14.3
+039;spits naald O;3;46.1;14.3
+040;spits naald N;3;46.1;14.3
+041;spits naald Z;3;46.1;14.3
+042;spits voet W;3;31.7;11.7
+043;spits voet O;3;11.7;31.7
+044;spits voet N;3;31.7;11.7
+045;spits voet Z;3;31.7;11.7
+046;spits kern A;1;105.0;30.7
+047;spits kern B;3;30.2;36.3
+048;spits punt N;2;6.2;18.4
+049;spits punt Z;2;5.4;18.4
+050;dak bijgebouw N;3;32.0;38.5
+051;bijgebouw N W;3;29.6;35.2
+052;bijgebouw N buiten;3;19.7;30.0
+053;dak bijgebouw Z;3;32.0;38.5
+054;bijgebouw Z W;3;29.6;35.2
+055;bijgebouw Z buiten;3;19.7;30.0
+056;lange muur Z;1;195.0;92.3
+057;koorsluiting 1;2;12.0;92.3
+058;koorsluiting 2;3;92.3;12.0
+059;koorsluiting 3;3;92.3;12.0
+060;lange muur N;1;92.3;195.0
+061;spant schip 1;2;35.0;115.0
+062;spant schip 2;2;115.0;35.0
+063;spant schip 3;2;35.0;115.0
+064;spant schip 4;2;35.0;115.0
+065;spant schip 5;2;35.0;115.0
+066;spant sluiting 45;1;11.5;104.4
+067;spant sluiting 0;2;104.4;11.5
+068;spant sluiting -45;2;104.4;11.5
+069;transept N W;2;92.3;40.0
+070;transept N O;3;40.0;92.3
+071;transeptgevel N;2;92.3;35.0
+072;spant transept N1;2;35.0;115.0
+073;spant schild N;1;16.5;113.1
+074;transept Z W;3;40.0;92.3
+075;transept Z O;3;40.0;92.3
+076;transeptgevel Z;2;92.3;35.0
+077;spant transept Z1;2;115.0;35.0
+078;spant schild Z;2;113.1;16.5
+079;zijbeuk N buitenmuur;1;108.0;61.4
+080;zijbeuk N west;2;45.0;40.0
+081;portaal N W;3;45.0;20.5
+082;portaal N O;3;20.5;45.0
+083;portaalgevel N;3;21.6;61.4
+084;zijbeuk Z buitenmuur;2;61.4;108.0
+085;zijbeuk Z west;3;40.0;45.0
+086;portaal Z W;3;20.5;45.0
+087;portaal Z O;3;20.5;45.0
+088;portaalgevel Z;3;21.6;61.4
+089;kooromgang dak;1;94.8;94.0
+090;kooromgang 0;2;49.5;45.7
+091;kooromgang 1;3;49.5;20.3
+092;kooromgang 2;3;49.5;19.5
+093;kooromgang 3;3;18.9;49.5
+094;kooromgang 4;3;18.6;49.5
+095;kooromgang 5;3;49.5;18.9
+096;kooromgang 6;3;49.5;19.5
+097;kooromgang 7;3;20.3;49.5
+098;kooromgang 8;2;49.5;45.7
+099;balustrade 0;2;5.0;45.7
+100;balustrade 1;2;5.0;20.3
+101;balustrade 2;2;19.5;5.0
+102;balustrade 3;2;5.0;18.9
+103;balustrade 4;2;5.0;18.6
+104;balustrade 5;2;5.0;18.9
+105;balustrade 6;2;5.0;19.5
+106;balustrade 7;2;5.0;20.3
+107;balustrade 8;2;5.0;45.7
+PROEF;proefstrook sleuven 2.7-3.2;2;16;74

@@ -1,0 +1,74 @@
+[
+ {
+  "nr": "08",
+  "titel": "Het koor vanuit het noordoosten",
+  "foto": "08_Bovenkerk_Kampen_DSCF5118.jpg",
+  "breedte": 1280,
+  "hoogte": 960,
+  "camera": {
+   "target": [
+    146.047,
+    -12.751,
+    73.651
+   ],
+   "yaw": -1.95791,
+   "pitch": -0.21205,
+   "distance": 324.218,
+   "fov": 0.54131
+  },
+  "afwijking_px": 12.1,
+  "camera_m": [
+   131.9,
+   32.1,
+   1.6
+  ]
+ },
+ {
+  "nr": "32",
+  "titel": "Koor en noordtransept (Rijksdienst, ca. 1970)",
+  "foto": "32_Exterieur_oost_zijde_Kampen_20122457_RCE.jpg",
+  "breedte": 1280,
+  "hoogte": 1012,
+  "camera": {
+   "target": [
+    160.268,
+    -32.45,
+    62.026
+   ],
+   "yaw": -2.17225,
+   "pitch": -0.2041,
+   "distance": 280.346,
+   "fov": 0.80312
+  },
+  "afwijking_px": 14.5,
+  "camera_m": [
+   116.0,
+   36.9,
+   1.6
+  ]
+ },
+ {
+  "nr": "07",
+  "titel": "Toren en schip vanuit het zuidwesten",
+  "foto": "07_Boppe_of_Sint_Nikolaastsjerke_fan_Kampen.jpg",
+  "breedte": 1280,
+  "hoogte": 1444,
+  "camera": {
+   "target": [
+    86.991,
+    15.281,
+    102.669
+   ],
+   "yaw": -5.91888,
+   "pitch": -0.14015,
+   "distance": 696.391,
+   "fov": 0.5
+  },
+  "afwijking_px": 12.0,
+  "camera_m": [
+   -47.6,
+   -188.7,
+   1.6
+  ]
+ }
+]

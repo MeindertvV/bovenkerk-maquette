@@ -1,0 +1,7 @@
+shapely>=2.0
+numpy
+matplotlib
+rectpack
+pillow
+scipy
+opencv-python-headless

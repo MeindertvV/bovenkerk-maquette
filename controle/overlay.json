@@ -1,0 +1,1 @@
+{"commands":[{"command":"file.insert_mesh","params":{"path":"controle/3dbag_bovenkerk_1op300.stl","name":"BAG"}},{"command":"appearance.assign","params":{"components":["BAG"],"color":"#e03030","opacity":0.35}}]}

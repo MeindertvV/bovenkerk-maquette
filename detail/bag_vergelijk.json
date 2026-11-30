@@ -1,0 +1,11 @@
+{
+ "cellen_beide": 10123,
+ "alleen_bag": 165,
+ "alleen_model": 375,
+ "mediaan_abs_verschil_m": 0.63,
+ "gemiddeld_verschil_m": 0.21,
+ "p90_abs_m": 2.5,
+ "overlap_footprint_IoU": 0.949,
+ "max_hoogte_bag": 62.3,
+ "max_hoogte_model": 68.8
+}

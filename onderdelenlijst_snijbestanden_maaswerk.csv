@@ -1,0 +1,53 @@
+nummer;naam;plaat;breedte_mm;hoogte_mm
+M01;maaswerk bijgebouw N buiten;1;10.3;5.6
+M02;maaswerk bijgebouw Z buiten;1;5.6;10.3
+M03;maaswerk lange muur Z;1;8.2;24.9
+M04;maaswerk lange muur Z;1;24.9;8.2
+M05;maaswerk lange muur Z;1;8.2;24.9
+M06;maaswerk lange muur Z;1;8.2;24.9
+M07;maaswerk lange muur Z;1;8.2;24.9
+M08;maaswerk lange muur Z;1;35.6;8.2
+M09;maaswerk lange muur Z;1;35.6;8.2
+M10;maaswerk lange muur Z;1;35.6;8.2
+M11;maaswerk koorsluiting 1;1;35.6;8.2
+M12;maaswerk koorsluiting 2;1;35.6;8.2
+M13;maaswerk koorsluiting 3;1;8.2;35.6
+M14;maaswerk lange muur N;1;8.2;24.9
+M15;maaswerk lange muur N;1;8.2;24.9
+M16;maaswerk lange muur N;1;24.9;8.2
+M17;maaswerk lange muur N;1;8.2;24.9
+M18;maaswerk lange muur N;1;8.2;24.9
+M19;maaswerk lange muur N;1;35.6;8.2
+M20;maaswerk lange muur N;1;8.2;35.6
+M21;maaswerk lange muur N;1;35.6;8.2
+M22;maaswerk transept N W;1;8.2;34.6
+M23;maaswerk transept N W;1;34.6;8.2
+M24;maaswerk transept N O;1;8.2;34.6
+M25;maaswerk transept N O;1;34.6;8.2
+M26;maaswerk transeptgevel N;1;18.6;63.6
+M27;maaswerk transept Z W;1;34.6;8.2
+M28;maaswerk transept Z W;1;8.2;34.6
+M29;maaswerk transept Z O;1;34.6;8.2
+M30;maaswerk transept Z O;1;8.2;34.6
+M31;maaswerk transeptgevel Z;1;18.6;63.6
+M32;maaswerk zijbeuk N buitenmuur;1;10.2;35.3
+M33;maaswerk zijbeuk N buitenmuur;1;35.3;10.2
+M34;maaswerk zijbeuk N buitenmuur;1;10.2;35.3
+M35;maaswerk zijbeuk N buitenmuur;1;10.2;35.3
+M36;maaswerk portaalgevel N;1;23.6;8.9
+M37;maaswerk zijbeuk Z buitenmuur;1;35.3;10.2
+M38;maaswerk zijbeuk Z buitenmuur;1;10.2;35.3
+M39;maaswerk zijbeuk Z buitenmuur;1;10.2;35.3
+M40;maaswerk zijbeuk Z buitenmuur;1;10.2;35.3
+M41;maaswerk portaalgevel Z;1;8.9;23.6
+M42;maaswerk kooromgang 0;1;8.2;26.9
+M43;maaswerk kooromgang 0;1;8.2;26.9
+M44;maaswerk kooromgang 1;1;8.2;26.9
+M45;maaswerk kooromgang 2;1;8.2;26.9
+M46;maaswerk kooromgang 3;1;8.2;26.9
+M47;maaswerk kooromgang 4;1;8.2;26.9
+M48;maaswerk kooromgang 5;1;26.9;8.2
+M49;maaswerk kooromgang 6;1;8.2;26.9
+M50;maaswerk kooromgang 7;1;8.2;26.9
+M51;maaswerk kooromgang 8;1;8.2;26.9
+M52;maaswerk kooromgang 8;1;26.9;8.2

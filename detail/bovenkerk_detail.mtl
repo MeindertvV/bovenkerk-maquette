@@ -1,0 +1,2283 @@
+# SolidCraft material library
+newmtl terrein
+Kd 0.553 0.545 0.502
+newmtl toren_W_huid
+Kd 0.788 0.710 0.549
+newmtl toren_W
+Kd 0.788 0.710 0.549
+newmtl toren_W_galmbord
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_2
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_3
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_4
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_5
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_6
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_7
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_8
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_9
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_10
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_11
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_12
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_13
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_14
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_15
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_16
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_17
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_18
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmgat_achterwand
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmgat_achterwand_2
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmgat_achterwand_3
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmgat_achterwand_4
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_19
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_20
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_21
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_22
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_23
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_24
+Kd 0.431 0.471 0.502
+newmtl toren_W_galmbord_25
+Kd 0.431 0.471 0.502
+newmtl wijzerplaat_W
+Kd 0.122 0.184 0.353
+newmtl wijzerplaat_W_ring
+Kd 0.831 0.659 0.227
+newmtl wijzerplaat_W_wijzers
+Kd 0.831 0.659 0.227
+newmtl toren_N_huid
+Kd 0.788 0.710 0.549
+newmtl toren_N
+Kd 0.788 0.710 0.549
+newmtl toren_N_galmbord
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_2
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_3
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_4
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_5
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_6
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_7
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_8
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_9
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_10
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_11
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_12
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_13
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_14
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_15
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_16
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_17
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_18
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmgat_achterwand
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmgat_achterwand_2
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmgat_achterwand_3
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmgat_achterwand_4
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_19
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_20
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_21
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_22
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_23
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_24
+Kd 0.431 0.471 0.502
+newmtl toren_N_galmbord_25
+Kd 0.431 0.471 0.502
+newmtl wijzerplaat_N
+Kd 0.122 0.184 0.353
+newmtl wijzerplaat_N_ring
+Kd 0.831 0.659 0.227
+newmtl wijzerplaat_N_wijzers
+Kd 0.831 0.659 0.227
+newmtl toren_O_huid
+Kd 0.788 0.710 0.549
+newmtl toren_O
+Kd 0.788 0.710 0.549
+newmtl toren_O_galmbord
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_2
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_3
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_4
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_5
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_6
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_7
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_8
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_9
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_10
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_11
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_12
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_13
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_14
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_15
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_16
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_17
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_18
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmgat_achterwand
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmgat_achterwand_2
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmgat_achterwand_3
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmgat_achterwand_4
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_19
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_20
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_21
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_22
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_23
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_24
+Kd 0.431 0.471 0.502
+newmtl toren_O_galmbord_25
+Kd 0.431 0.471 0.502
+newmtl wijzerplaat_O
+Kd 0.122 0.184 0.353
+newmtl wijzerplaat_O_ring
+Kd 0.831 0.659 0.227
+newmtl wijzerplaat_O_wijzers
+Kd 0.831 0.659 0.227
+newmtl toren_Z_huid
+Kd 0.788 0.710 0.549
+newmtl toren_Z
+Kd 0.788 0.710 0.549
+newmtl toren_Z_galmbord
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_2
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_3
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_4
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_5
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_6
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_7
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_8
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_9
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_10
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_11
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_12
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_13
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_14
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_15
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_16
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_17
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_18
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmgat_achterwand
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmgat_achterwand_2
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmgat_achterwand_3
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmgat_achterwand_4
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_19
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_20
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_21
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_22
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_23
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_24
+Kd 0.431 0.471 0.502
+newmtl toren_Z_galmbord_25
+Kd 0.431 0.471 0.502
+newmtl wijzerplaat_Z
+Kd 0.122 0.184 0.353
+newmtl wijzerplaat_Z_ring
+Kd 0.831 0.659 0.227
+newmtl wijzerplaat_Z_wijzers
+Kd 0.831 0.659 0.227
+newmtl toren_lijst_1
+Kd 0.788 0.710 0.549
+newmtl toren_lijst_2
+Kd 0.788 0.710 0.549
+newmtl toren_lijst_3
+Kd 0.788 0.710 0.549
+newmtl toren_lijst_4
+Kd 0.788 0.710 0.549
+newmtl toren_hoekpijler
+Kd 0.788 0.710 0.549
+newmtl toren_hoekpijler_2
+Kd 0.788 0.710 0.549
+newmtl toren_hoekpijler_3
+Kd 0.788 0.710 0.549
+newmtl toren_hoekpijler_4
+Kd 0.788 0.710 0.549
+newmtl westpoortje_omlijsting
+Kd 0.851 0.812 0.714
+newmtl westpoortje_hoofdgestel
+Kd 0.851 0.812 0.714
+newmtl westpoortje_fronton
+Kd 0.851 0.812 0.714
+newmtl westpoortje_deur
+Kd 0.290 0.188 0.125
+newmtl spitsvoet__schilddak_
+Kd 0.294 0.333 0.376
+newmtl naaldspits__achtkant_
+Kd 0.294 0.333 0.376
+newmtl dakkapel_voet
+Kd 0.294 0.333 0.376
+newmtl dakkapel_voet_2
+Kd 0.294 0.333 0.376
+newmtl dakkapel_voet_3
+Kd 0.294 0.333 0.376
+newmtl dakkapel_voet_4
+Kd 0.294 0.333 0.376
+newmtl dakkapel_naald
+Kd 0.294 0.333 0.376
+newmtl dakkapel_naald_2
+Kd 0.294 0.333 0.376
+newmtl dakkapel_naald_3
+Kd 0.294 0.333 0.376
+newmtl dakkapel_naald_4
+Kd 0.294 0.333 0.376
+newmtl spits_bol
+Kd 0.831 0.659 0.227
+newmtl spits_stang
+Kd 0.165 0.165 0.165
+newmtl spits_kruis
+Kd 0.165 0.165 0.165
+newmtl windvaan
+Kd 0.831 0.659 0.227
+newmtl schipmuur_N
+Kd 0.549 0.424 0.345
+newmtl lichtbeukpijler_N
+Kd 0.788 0.710 0.549
+newmtl lichtbeukpijler_N_2
+Kd 0.788 0.710 0.549
+newmtl lichtbeukpijler_N_3
+Kd 0.788 0.710 0.549
+newmtl lichtbeukpijler_N_4
+Kd 0.788 0.710 0.549
+newmtl lichtbeukpijler_N_5
+Kd 0.788 0.710 0.549
+newmtl kroonlijst_schip_N
+Kd 0.788 0.710 0.549
+newmtl schipmuur_Z
+Kd 0.549 0.424 0.345
+newmtl lichtbeukpijler_Z
+Kd 0.788 0.710 0.549
+newmtl lichtbeukpijler_Z_2
+Kd 0.788 0.710 0.549
+newmtl lichtbeukpijler_Z_3
+Kd 0.788 0.710 0.549
+newmtl lichtbeukpijler_Z_4
+Kd 0.788 0.710 0.549
+newmtl lichtbeukpijler_Z_5
+Kd 0.788 0.710 0.549
+newmtl kroonlijst_schip_Z
+Kd 0.788 0.710 0.549
+newmtl zijbeukmuur_N
+Kd 0.788 0.710 0.549
+newmtl zijbeuk_westgevel_N
+Kd 0.788 0.710 0.549
+newmtl steunbeer_zijbeuk_N_1
+Kd 0.788 0.710 0.549
+newmtl steunbeer_zijbeuk_N_2
+Kd 0.788 0.710 0.549
+newmtl steunbeer_zijbeuk_N_1_2
+Kd 0.788 0.710 0.549
+newmtl steunbeer_zijbeuk_N_2_2
+Kd 0.788 0.710 0.549
+newmtl steunbeer_zijbeuk_N_1_3
+Kd 0.788 0.710 0.549
+newmtl steunbeer_zijbeuk_N_2_3
+Kd 0.788 0.710 0.549
+newmtl steunbeer_zijbeuk_N_1_4
+Kd 0.788 0.710 0.549
+newmtl steunbeer_zijbeuk_N_2_4
+Kd 0.788 0.710 0.549
+newmtl steunbeer_zijbeuk_N_1_5
+Kd 0.788 0.710 0.549
+newmtl steunbeer_zijbeuk_N_2_5
+Kd 0.788 0.710 0.549
+newmtl gootlijst_zijbeuk_N
+Kd 0.788 0.710 0.549
+newmtl zijbeukmuur_Z
+Kd 0.788 0.710 0.549
+newmtl zijbeuk_westgevel_Z
+Kd 0.788 0.710 0.549
+newmtl steunbeer_zijbeuk_Z_1
+Kd 0.788 0.710 0.549
+newmtl steunbeer_zijbeuk_Z_2
+Kd 0.788 0.710 0.549
+newmtl steunbeer_zijbeuk_Z_1_2
+Kd 0.788 0.710 0.549
+newmtl steunbeer_zijbeuk_Z_2_2
+Kd 0.788 0.710 0.549
+newmtl steunbeer_zijbeuk_Z_1_3
+Kd 0.788 0.710 0.549
+newmtl steunbeer_zijbeuk_Z_2_3
+Kd 0.788 0.710 0.549
+newmtl steunbeer_zijbeuk_Z_1_4
+Kd 0.788 0.710 0.549
+newmtl steunbeer_zijbeuk_Z_2_4
+Kd 0.788 0.710 0.549
+newmtl steunbeer_zijbeuk_Z_1_5
+Kd 0.788 0.710 0.549
+newmtl steunbeer_zijbeuk_Z_2_5
+Kd 0.788 0.710 0.549
+newmtl gootlijst_zijbeuk_Z
+Kd 0.788 0.710 0.549
+newmtl portaal_N_voorgevel
+Kd 0.851 0.812 0.714
+newmtl portaal_N_westgevel_huid
+Kd 0.851 0.812 0.714
+newmtl portaal_N_westgevel
+Kd 0.851 0.812 0.714
+newmtl portaal_N_oostgevel
+Kd 0.851 0.812 0.714
+newmtl portaal_N_deuren
+Kd 0.290 0.188 0.125
+newmtl portaal_N_hoekbeer_1
+Kd 0.851 0.812 0.714
+newmtl portaal_N_hoekbeer_2
+Kd 0.851 0.812 0.714
+newmtl portaal_N_hoekbeer_1_2
+Kd 0.851 0.812 0.714
+newmtl portaal_N_hoekbeer_2_2
+Kd 0.851 0.812 0.714
+newmtl portaal_Z_voorgevel
+Kd 0.851 0.812 0.714
+newmtl portaal_Z_westgevel_huid
+Kd 0.851 0.812 0.714
+newmtl portaal_Z_westgevel
+Kd 0.851 0.812 0.714
+newmtl portaal_Z_oostgevel
+Kd 0.851 0.812 0.714
+newmtl portaal_Z_deuren
+Kd 0.290 0.188 0.125
+newmtl portaal_Z_hoekbeer_1
+Kd 0.851 0.812 0.714
+newmtl portaal_Z_hoekbeer_2
+Kd 0.851 0.812 0.714
+newmtl portaal_Z_hoekbeer_1_2
+Kd 0.851 0.812 0.714
+newmtl portaal_Z_hoekbeer_2_2
+Kd 0.851 0.812 0.714
+newmtl transeptgevel_N
+Kd 0.549 0.424 0.345
+newmtl transept_N_west
+Kd 0.549 0.424 0.345
+newmtl transept_N_oost
+Kd 0.549 0.424 0.345
+newmtl transept_hoekpijler_N
+Kd 0.788 0.710 0.549
+newmtl transept_hoekpijler_N_2
+Kd 0.788 0.710 0.549
+newmtl kroonlijst_transept_N
+Kd 0.788 0.710 0.549
+newmtl transeptgevel_Z
+Kd 0.549 0.424 0.345
+newmtl transept_Z_west
+Kd 0.549 0.424 0.345
+newmtl transept_Z_oost
+Kd 0.549 0.424 0.345
+newmtl transept_hoekpijler_Z
+Kd 0.788 0.710 0.549
+newmtl transept_hoekpijler_Z_2
+Kd 0.788 0.710 0.549
+newmtl kroonlijst_transept_Z
+Kd 0.788 0.710 0.549
+newmtl koormuur_N
+Kd 0.788 0.710 0.549
+newmtl koorpijler_N
+Kd 0.788 0.710 0.549
+newmtl koorpijler_N_2
+Kd 0.788 0.710 0.549
+newmtl koorpijler_N_3
+Kd 0.788 0.710 0.549
+newmtl koormuur_Z
+Kd 0.788 0.710 0.549
+newmtl koorpijler_Z
+Kd 0.788 0.710 0.549
+newmtl koorpijler_Z_2
+Kd 0.788 0.710 0.549
+newmtl koorpijler_Z_3
+Kd 0.788 0.710 0.549
+newmtl koorsluiting_1
+Kd 0.788 0.710 0.549
+newmtl koorsluiting_2
+Kd 0.788 0.710 0.549
+newmtl koorsluiting_3
+Kd 0.788 0.710 0.549
+newmtl koorsluiting_pijler
+Kd 0.788 0.710 0.549
+newmtl koorsluiting_pijler_2
+Kd 0.788 0.710 0.549
+newmtl koorgalerij_1
+Kd 0.788 0.710 0.549
+newmtl koorgalerij_2
+Kd 0.788 0.710 0.549
+newmtl koorgalerij_3
+Kd 0.788 0.710 0.549
+newmtl koorgalerij_4
+Kd 0.788 0.710 0.549
+newmtl koorgalerij_5
+Kd 0.788 0.710 0.549
+newmtl kooromgang_N
+Kd 0.722 0.698 0.604
+newmtl kooromgang_Z
+Kd 0.722 0.698 0.604
+newmtl kapel_1
+Kd 0.722 0.698 0.604
+newmtl kapel_2
+Kd 0.722 0.698 0.604
+newmtl kapel_3
+Kd 0.722 0.698 0.604
+newmtl kapel_4
+Kd 0.722 0.698 0.604
+newmtl kapel_5
+Kd 0.722 0.698 0.604
+newmtl kapel_6
+Kd 0.722 0.698 0.604
+newmtl kapel_7
+Kd 0.722 0.698 0.604
+newmtl steunbeer_kapel_1
+Kd 0.722 0.698 0.604
+newmtl steunbeer_kapel_2
+Kd 0.722 0.698 0.604
+newmtl steunbeer_kapel_1_2
+Kd 0.722 0.698 0.604
+newmtl steunbeer_kapel_2_2
+Kd 0.722 0.698 0.604
+newmtl steunbeer_kapel_1_3
+Kd 0.722 0.698 0.604
+newmtl steunbeer_kapel_2_3
+Kd 0.722 0.698 0.604
+newmtl steunbeer_kapel_1_4
+Kd 0.722 0.698 0.604
+newmtl steunbeer_kapel_2_4
+Kd 0.722 0.698 0.604
+newmtl steunbeer_kapel_1_5
+Kd 0.722 0.698 0.604
+newmtl steunbeer_kapel_2_5
+Kd 0.722 0.698 0.604
+newmtl steunbeer_kapel_1_6
+Kd 0.722 0.698 0.604
+newmtl steunbeer_kapel_2_6
+Kd 0.722 0.698 0.604
+newmtl steunbeer_kapel_1_7
+Kd 0.722 0.698 0.604
+newmtl steunbeer_kapel_2_7
+Kd 0.722 0.698 0.604
+newmtl steunbeer_kapel_1_8
+Kd 0.722 0.698 0.604
+newmtl steunbeer_kapel_2_8
+Kd 0.722 0.698 0.604
+newmtl steunbeer_kooromgang_1
+Kd 0.722 0.698 0.604
+newmtl steunbeer_kooromgang_2
+Kd 0.722 0.698 0.604
+newmtl steunbeer_kooromgang_1_2
+Kd 0.722 0.698 0.604
+newmtl steunbeer_kooromgang_2_2
+Kd 0.722 0.698 0.604
+newmtl balustrade_1
+Kd 0.788 0.710 0.549
+newmtl balustrade_2
+Kd 0.788 0.710 0.549
+newmtl balustrade_3
+Kd 0.788 0.710 0.549
+newmtl balustrade_4
+Kd 0.788 0.710 0.549
+newmtl balustrade_5
+Kd 0.788 0.710 0.549
+newmtl balustrade_6
+Kd 0.788 0.710 0.549
+newmtl balustrade_7
+Kd 0.788 0.710 0.549
+newmtl balustrade_8
+Kd 0.788 0.710 0.549
+newmtl balustrade_9
+Kd 0.788 0.710 0.549
+newmtl traptoren_onderbouw
+Kd 0.549 0.424 0.345
+newmtl traptoren
+Kd 0.788 0.710 0.549
+newmtl traptoren_lijst
+Kd 0.788 0.710 0.549
+newmtl traptoren_kap
+Kd 0.431 0.471 0.502
+newmtl dakruiter_voet
+Kd 0.431 0.471 0.502
+newmtl dakruiter_stijl
+Kd 0.431 0.471 0.502
+newmtl dakruiter_stijl_2
+Kd 0.431 0.471 0.502
+newmtl dakruiter_stijl_3
+Kd 0.431 0.471 0.502
+newmtl dakruiter_stijl_4
+Kd 0.431 0.471 0.502
+newmtl dakruiter_stijl_5
+Kd 0.431 0.471 0.502
+newmtl dakruiter_stijl_6
+Kd 0.431 0.471 0.502
+newmtl dakruiter_stijl_7
+Kd 0.431 0.471 0.502
+newmtl dakruiter_stijl_8
+Kd 0.431 0.471 0.502
+newmtl dakruiter_lijst
+Kd 0.431 0.471 0.502
+newmtl dakruiter_spitsje
+Kd 0.431 0.471 0.502
+newmtl dakruiter_bol
+Kd 0.831 0.659 0.227
+newmtl dakruiter_kruis
+Kd 0.165 0.165 0.165
+newmtl dakruiter_stang
+Kd 0.165 0.165 0.165
+newmtl bijgebouw_N_1
+Kd 0.627 0.322 0.227
+newmtl bijgebouw_N_2
+Kd 0.627 0.322 0.227
+newmtl bijgebouw_N_3
+Kd 0.627 0.322 0.227
+newmtl bijgebouw_N_plafond
+Kd 0.478 0.353 0.227
+newmtl bijgebouw_Z_1
+Kd 0.627 0.322 0.227
+newmtl bijgebouw_Z_2
+Kd 0.627 0.322 0.227
+newmtl bijgebouw_Z_3
+Kd 0.627 0.322 0.227
+newmtl bijgebouw_Z_plafond
+Kd 0.478 0.353 0.227
+newmtl dwarskap_N_1_1
+Kd 0.294 0.333 0.376
+newmtl dwarskap_N_1_2
+Kd 0.294 0.333 0.376
+newmtl dwarskap_N_1_3
+Kd 0.294 0.333 0.376
+newmtl dwarskap_N_2_1
+Kd 0.294 0.333 0.376
+newmtl dwarskap_N_2_2
+Kd 0.294 0.333 0.376
+newmtl dwarskap_N_2_3
+Kd 0.294 0.333 0.376
+newmtl dwarskap_N_3_1
+Kd 0.294 0.333 0.376
+newmtl dwarskap_N_3_2
+Kd 0.294 0.333 0.376
+newmtl dwarskap_N_3_3
+Kd 0.294 0.333 0.376
+newmtl dwarskap_N_4_1
+Kd 0.294 0.333 0.376
+newmtl dwarskap_N_4_2
+Kd 0.294 0.333 0.376
+newmtl dwarskap_N_4_3
+Kd 0.294 0.333 0.376
+newmtl dwarskap_N_5_1
+Kd 0.294 0.333 0.376
+newmtl dwarskap_N_5_2
+Kd 0.294 0.333 0.376
+newmtl dwarskap_N_5_3
+Kd 0.294 0.333 0.376
+newmtl dwarskap_Z_1_1
+Kd 0.294 0.333 0.376
+newmtl dwarskap_Z_1_2
+Kd 0.294 0.333 0.376
+newmtl dwarskap_Z_1_3
+Kd 0.294 0.333 0.376
+newmtl dwarskap_Z_2_1
+Kd 0.294 0.333 0.376
+newmtl dwarskap_Z_2_2
+Kd 0.294 0.333 0.376
+newmtl dwarskap_Z_2_3
+Kd 0.294 0.333 0.376
+newmtl dwarskap_Z_3_1
+Kd 0.294 0.333 0.376
+newmtl dwarskap_Z_3_2
+Kd 0.294 0.333 0.376
+newmtl dwarskap_Z_3_3
+Kd 0.294 0.333 0.376
+newmtl dwarskap_Z_4_1
+Kd 0.294 0.333 0.376
+newmtl dwarskap_Z_4_2
+Kd 0.294 0.333 0.376
+newmtl dwarskap_Z_4_3
+Kd 0.294 0.333 0.376
+newmtl dwarskap_Z_5_1
+Kd 0.294 0.333 0.376
+newmtl dwarskap_Z_5_2
+Kd 0.294 0.333 0.376
+newmtl dwarskap_Z_5_3
+Kd 0.294 0.333 0.376
+newmtl portaaldak_N_1
+Kd 0.294 0.333 0.376
+newmtl portaaldak_N_2
+Kd 0.294 0.333 0.376
+newmtl portaaldak_N_3
+Kd 0.294 0.333 0.376
+newmtl portaaldak_Z_1
+Kd 0.294 0.333 0.376
+newmtl portaaldak_Z_2
+Kd 0.294 0.333 0.376
+newmtl portaaldak_Z_3
+Kd 0.294 0.333 0.376
+newmtl transeptdak_1
+Kd 0.294 0.333 0.376
+newmtl transeptdak_2
+Kd 0.294 0.333 0.376
+newmtl transeptdak_3
+Kd 0.294 0.333 0.376
+newmtl transeptdak_4
+Kd 0.294 0.333 0.376
+newmtl hoofddak_1
+Kd 0.294 0.333 0.376
+newmtl hoofddak_2
+Kd 0.294 0.333 0.376
+newmtl hoofddak_3
+Kd 0.294 0.333 0.376
+newmtl hoofddak_4
+Kd 0.294 0.333 0.376
+newmtl hoofddak_5
+Kd 0.294 0.333 0.376
+newmtl kapeldak_1_1
+Kd 0.294 0.333 0.376
+newmtl kapeldak_1_2
+Kd 0.294 0.333 0.376
+newmtl kapeldak_1_3
+Kd 0.294 0.333 0.376
+newmtl kapeldak_1_4
+Kd 0.294 0.333 0.376
+newmtl kapeldak_2_1
+Kd 0.294 0.333 0.376
+newmtl kapeldak_2_2
+Kd 0.294 0.333 0.376
+newmtl kapeldak_2_3
+Kd 0.294 0.333 0.376
+newmtl kapeldak_2_4
+Kd 0.294 0.333 0.376
+newmtl kapeldak_3_1
+Kd 0.294 0.333 0.376
+newmtl kapeldak_3_2
+Kd 0.294 0.333 0.376
+newmtl kapeldak_3_3
+Kd 0.294 0.333 0.376
+newmtl kapeldak_3_4
+Kd 0.294 0.333 0.376
+newmtl kapeldak_4_1
+Kd 0.294 0.333 0.376
+newmtl kapeldak_4_2
+Kd 0.294 0.333 0.376
+newmtl kapeldak_4_3
+Kd 0.294 0.333 0.376
+newmtl kapeldak_4_4
+Kd 0.294 0.333 0.376
+newmtl kapeldak_5_1
+Kd 0.294 0.333 0.376
+newmtl kapeldak_5_2
+Kd 0.294 0.333 0.376
+newmtl kapeldak_5_3
+Kd 0.294 0.333 0.376
+newmtl kapeldak_5_4
+Kd 0.294 0.333 0.376
+newmtl kapeldak_6_1
+Kd 0.294 0.333 0.376
+newmtl kapeldak_6_2
+Kd 0.294 0.333 0.376
+newmtl kapeldak_6_3
+Kd 0.294 0.333 0.376
+newmtl kapeldak_6_4
+Kd 0.294 0.333 0.376
+newmtl kapeldak_7_1
+Kd 0.294 0.333 0.376
+newmtl kapeldak_7_2
+Kd 0.294 0.333 0.376
+newmtl kapeldak_7_3
+Kd 0.294 0.333 0.376
+newmtl kapeldak_7_4
+Kd 0.294 0.333 0.376
+newmtl kooromgangdak_N_1_1
+Kd 0.294 0.333 0.376
+newmtl kooromgangdak_N_1_2
+Kd 0.294 0.333 0.376
+newmtl kooromgangdak_N_1_3
+Kd 0.294 0.333 0.376
+newmtl kooromgangdak_N_1_4
+Kd 0.294 0.333 0.376
+newmtl kooromgangdak_N_2_1
+Kd 0.294 0.333 0.376
+newmtl kooromgangdak_N_2_2
+Kd 0.294 0.333 0.376
+newmtl kooromgangdak_N_2_3
+Kd 0.294 0.333 0.376
+newmtl kooromgangdak_N_2_4
+Kd 0.294 0.333 0.376
+newmtl kooromgangdak_Z_1_1
+Kd 0.294 0.333 0.376
+newmtl kooromgangdak_Z_1_2
+Kd 0.294 0.333 0.376
+newmtl kooromgangdak_Z_1_3
+Kd 0.294 0.333 0.376
+newmtl kooromgangdak_Z_1_4
+Kd 0.294 0.333 0.376
+newmtl kooromgangdak_Z_2_1
+Kd 0.294 0.333 0.376
+newmtl kooromgangdak_Z_2_2
+Kd 0.294 0.333 0.376
+newmtl kooromgangdak_Z_2_3
+Kd 0.294 0.333 0.376
+newmtl kooromgangdak_Z_2_4
+Kd 0.294 0.333 0.376
+newmtl bijgebouwdak_N_1
+Kd 0.294 0.333 0.376
+newmtl bijgebouwdak_N_2
+Kd 0.294 0.333 0.376
+newmtl bijgebouwdak_N_3
+Kd 0.294 0.333 0.376
+newmtl bijgebouwdak_N_4
+Kd 0.294 0.333 0.376
+newmtl bijgebouwdak_Z_1
+Kd 0.294 0.333 0.376
+newmtl bijgebouwdak_Z_2
+Kd 0.294 0.333 0.376
+newmtl bijgebouwdak_Z_3
+Kd 0.294 0.333 0.376
+newmtl bijgebouwdak_Z_4
+Kd 0.294 0.333 0.376
+newmtl pinakel_lichtbeuk_N_schacht
+Kd 0.788 0.710 0.549
+newmtl pinakel_lichtbeuk_N_spitsje
+Kd 0.788 0.710 0.549
+newmtl pinakel_lichtbeuk_N_schacht_2
+Kd 0.788 0.710 0.549
+newmtl pinakel_lichtbeuk_N_spitsje_2
+Kd 0.788 0.710 0.549
+newmtl pinakel_lichtbeuk_N_schacht_3
+Kd 0.788 0.710 0.549
+newmtl pinakel_lichtbeuk_N_spitsje_3
+Kd 0.788 0.710 0.549
+newmtl pinakel_lichtbeuk_N_schacht_4
+Kd 0.788 0.710 0.549
+newmtl pinakel_lichtbeuk_N_spitsje_4
+Kd 0.788 0.710 0.549
+newmtl pinakel_lichtbeuk_N_schacht_5
+Kd 0.788 0.710 0.549
+newmtl pinakel_lichtbeuk_N_spitsje_5
+Kd 0.788 0.710 0.549
+newmtl pinakel_lichtbeuk_Z_schacht
+Kd 0.788 0.710 0.549
+newmtl pinakel_lichtbeuk_Z_spitsje
+Kd 0.788 0.710 0.549
+newmtl pinakel_lichtbeuk_Z_schacht_2
+Kd 0.788 0.710 0.549
+newmtl pinakel_lichtbeuk_Z_spitsje_2
+Kd 0.788 0.710 0.549
+newmtl pinakel_lichtbeuk_Z_schacht_3
+Kd 0.788 0.710 0.549
+newmtl pinakel_lichtbeuk_Z_spitsje_3
+Kd 0.788 0.710 0.549
+newmtl pinakel_lichtbeuk_Z_schacht_4
+Kd 0.788 0.710 0.549
+newmtl pinakel_lichtbeuk_Z_spitsje_4
+Kd 0.788 0.710 0.549
+newmtl pinakel_lichtbeuk_Z_schacht_5
+Kd 0.788 0.710 0.549
+newmtl pinakel_lichtbeuk_Z_spitsje_5
+Kd 0.788 0.710 0.549
+newmtl portaal_N_pinakel_schacht
+Kd 0.788 0.710 0.549
+newmtl portaal_N_pinakel_spitsje
+Kd 0.788 0.710 0.549
+newmtl portaal_N_pinakel_schacht_2
+Kd 0.788 0.710 0.549
+newmtl portaal_N_pinakel_spitsje_2
+Kd 0.788 0.710 0.549
+newmtl portaal_Z_pinakel_schacht
+Kd 0.788 0.710 0.549
+newmtl portaal_Z_pinakel_spitsje
+Kd 0.788 0.710 0.549
+newmtl portaal_Z_pinakel_schacht_2
+Kd 0.788 0.710 0.549
+newmtl portaal_Z_pinakel_spitsje_2
+Kd 0.788 0.710 0.549
+newmtl pinakel_transept_N_schacht
+Kd 0.788 0.710 0.549
+newmtl pinakel_transept_N_spitsje
+Kd 0.788 0.710 0.549
+newmtl pinakel_transept_N_schacht_2
+Kd 0.788 0.710 0.549
+newmtl pinakel_transept_N_spitsje_2
+Kd 0.788 0.710 0.549
+newmtl pinakel_transept_Z_schacht
+Kd 0.788 0.710 0.549
+newmtl pinakel_transept_Z_spitsje
+Kd 0.788 0.710 0.549
+newmtl pinakel_transept_Z_schacht_2
+Kd 0.788 0.710 0.549
+newmtl pinakel_transept_Z_spitsje_2
+Kd 0.788 0.710 0.549
+newmtl pinakel_koor_N_schacht
+Kd 0.788 0.710 0.549
+newmtl pinakel_koor_N_spitsje
+Kd 0.788 0.710 0.549
+newmtl pinakel_koor_N_schacht_2
+Kd 0.788 0.710 0.549
+newmtl pinakel_koor_N_spitsje_2
+Kd 0.788 0.710 0.549
+newmtl pinakel_koor_N_schacht_3
+Kd 0.788 0.710 0.549
+newmtl pinakel_koor_N_spitsje_3
+Kd 0.788 0.710 0.549
+newmtl pinakel_koor_Z_schacht
+Kd 0.788 0.710 0.549
+newmtl pinakel_koor_Z_spitsje
+Kd 0.788 0.710 0.549
+newmtl pinakel_koor_Z_schacht_2
+Kd 0.788 0.710 0.549
+newmtl pinakel_koor_Z_spitsje_2
+Kd 0.788 0.710 0.549
+newmtl pinakel_koor_Z_schacht_3
+Kd 0.788 0.710 0.549
+newmtl pinakel_koor_Z_spitsje_3
+Kd 0.788 0.710 0.549
+newmtl pinakel_koorsluiting_schacht
+Kd 0.788 0.710 0.549
+newmtl pinakel_koorsluiting_spitsje
+Kd 0.788 0.710 0.549
+newmtl pinakel_koorsluiting_schacht_2
+Kd 0.788 0.710 0.549
+newmtl pinakel_koorsluiting_spitsje_2
+Kd 0.788 0.710 0.549
+newmtl pinakel_balustrade_schacht
+Kd 0.788 0.710 0.549
+newmtl pinakel_balustrade_spitsje
+Kd 0.788 0.710 0.549
+newmtl pinakel_balustrade_schacht_2
+Kd 0.788 0.710 0.549
+newmtl pinakel_balustrade_spitsje_2
+Kd 0.788 0.710 0.549
+newmtl pinakel_balustrade_schacht_3
+Kd 0.788 0.710 0.549
+newmtl pinakel_balustrade_spitsje_3
+Kd 0.788 0.710 0.549
+newmtl pinakel_balustrade_schacht_4
+Kd 0.788 0.710 0.549
+newmtl pinakel_balustrade_spitsje_4
+Kd 0.788 0.710 0.549
+newmtl pinakel_balustrade_schacht_5
+Kd 0.788 0.710 0.549
+newmtl pinakel_balustrade_spitsje_5
+Kd 0.788 0.710 0.549
+newmtl pinakel_balustrade_schacht_6
+Kd 0.788 0.710 0.549
+newmtl pinakel_balustrade_spitsje_6
+Kd 0.788 0.710 0.549
+newmtl pinakel_balustrade_schacht_7
+Kd 0.788 0.710 0.549
+newmtl pinakel_balustrade_spitsje_7
+Kd 0.788 0.710 0.549
+newmtl pinakel_balustrade_schacht_8
+Kd 0.788 0.710 0.549
+newmtl pinakel_balustrade_spitsje_8
+Kd 0.788 0.710 0.549
+newmtl pinakel_balustrade_schacht_9
+Kd 0.788 0.710 0.549
+newmtl pinakel_balustrade_spitsje_9
+Kd 0.788 0.710 0.549
+newmtl pinakel_balustrade_schacht_10
+Kd 0.788 0.710 0.549
+newmtl pinakel_balustrade_spitsje_10
+Kd 0.788 0.710 0.549
+newmtl tussenarcade_N
+Kd 0.847 0.788 0.643
+newmtl tussenarcade_Z
+Kd 0.847 0.788 0.643
+newmtl gewelf_schip_1
+Kd 0.910 0.878 0.800
+newmtl gewelf_schip_1_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_schip_1_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_schip_1_rib_3
+Kd 0.824 0.737 0.557
+newmtl gewelf_schip_1_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_schip_2
+Kd 0.910 0.878 0.800
+newmtl gewelf_schip_2_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_schip_2_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_schip_2_rib_3
+Kd 0.824 0.737 0.557
+newmtl gewelf_schip_2_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_schip_2_gordelboog_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_schip_3
+Kd 0.910 0.878 0.800
+newmtl gewelf_schip_3_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_schip_3_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_schip_3_rib_3
+Kd 0.824 0.737 0.557
+newmtl gewelf_schip_3_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_schip_3_gordelboog_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_schip_4
+Kd 0.910 0.878 0.800
+newmtl gewelf_schip_4_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_schip_4_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_schip_4_rib_3
+Kd 0.824 0.737 0.557
+newmtl gewelf_schip_4_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_schip_4_gordelboog_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_schip_5
+Kd 0.910 0.878 0.800
+newmtl gewelf_schip_5_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_schip_5_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_schip_5_rib_3
+Kd 0.824 0.737 0.557
+newmtl gewelf_schip_5_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_schip_5_gordelboog_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_viering
+Kd 0.910 0.878 0.800
+newmtl gewelf_viering_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_viering_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_viering_rib_3
+Kd 0.824 0.737 0.557
+newmtl gewelf_viering_rib_4
+Kd 0.824 0.737 0.557
+newmtl gewelf_viering_rib_5
+Kd 0.824 0.737 0.557
+newmtl gewelf_viering_rib_6
+Kd 0.824 0.737 0.557
+newmtl gewelf_viering_rib_7
+Kd 0.824 0.737 0.557
+newmtl gewelf_viering_rib_8
+Kd 0.824 0.737 0.557
+newmtl gewelf_viering_rib_9
+Kd 0.824 0.737 0.557
+newmtl gewelf_viering_rib_10
+Kd 0.824 0.737 0.557
+newmtl gewelf_viering_rib_11
+Kd 0.824 0.737 0.557
+newmtl gewelf_viering_rib_12
+Kd 0.824 0.737 0.557
+newmtl gewelf_viering_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_transept_N_1
+Kd 0.910 0.878 0.800
+newmtl gewelf_transept_N_1_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_transept_N_1_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_transept_N_1_rib_3
+Kd 0.824 0.737 0.557
+newmtl gewelf_transept_N_1_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_transept_N_1_gordelboog_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_transept_N_2
+Kd 0.910 0.878 0.800
+newmtl gewelf_transept_N_2_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_transept_N_2_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_transept_N_2_rib_3
+Kd 0.824 0.737 0.557
+newmtl gewelf_transept_N_2_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_transept_Z_1
+Kd 0.910 0.878 0.800
+newmtl gewelf_transept_Z_1_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_transept_Z_1_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_transept_Z_1_rib_3
+Kd 0.824 0.737 0.557
+newmtl gewelf_transept_Z_1_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_transept_Z_1_gordelboog_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_transept_Z_2
+Kd 0.910 0.878 0.800
+newmtl gewelf_transept_Z_2_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_transept_Z_2_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_transept_Z_2_rib_3
+Kd 0.824 0.737 0.557
+newmtl gewelf_transept_Z_2_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_1
+Kd 0.910 0.878 0.800
+newmtl gewelf_koor_1_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_1_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_1_rib_3
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_1_rib_4
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_1_rib_5
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_1_rib_6
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_1_rib_7
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_1_rib_8
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_1_rib_9
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_1_rib_10
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_1_rib_11
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_1_rib_12
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_1_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_1_gordelboog_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_2
+Kd 0.910 0.878 0.800
+newmtl gewelf_koor_2_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_2_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_2_rib_3
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_2_rib_4
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_2_rib_5
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_2_rib_6
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_2_rib_7
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_2_rib_8
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_2_rib_9
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_2_rib_10
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_2_rib_11
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_2_rib_12
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_2_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_2_gordelboog_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_3
+Kd 0.910 0.878 0.800
+newmtl gewelf_koor_3_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_3_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_3_rib_3
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_3_rib_4
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_3_rib_5
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_3_rib_6
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_3_rib_7
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_3_rib_8
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_3_rib_9
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_3_rib_10
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_3_rib_11
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_3_rib_12
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_3_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_koor_3_gordelboog_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_koorsluiting
+Kd 0.910 0.878 0.800
+newmtl gewelf_koorsluiting_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_koorsluiting_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_koorsluiting_rib_3
+Kd 0.824 0.737 0.557
+newmtl gewelf_koorsluiting_rib_4
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_N_1
+Kd 0.910 0.878 0.800
+newmtl gewelf_zijbeuk_binnen_N_1_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_N_1_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_N_1
+Kd 0.910 0.878 0.800
+newmtl gewelf_zijbeuk_buiten_N_1_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_N_1_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_N_2
+Kd 0.910 0.878 0.800
+newmtl gewelf_zijbeuk_binnen_N_2_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_N_2_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_N_2_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_N_2
+Kd 0.910 0.878 0.800
+newmtl gewelf_zijbeuk_buiten_N_2_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_N_2_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_N_2_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_N_3
+Kd 0.910 0.878 0.800
+newmtl gewelf_zijbeuk_binnen_N_3_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_N_3_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_N_3_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_N_3
+Kd 0.910 0.878 0.800
+newmtl gewelf_zijbeuk_buiten_N_3_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_N_3_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_N_3_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_N_4
+Kd 0.910 0.878 0.800
+newmtl gewelf_zijbeuk_binnen_N_4_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_N_4_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_N_4_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_N_4
+Kd 0.910 0.878 0.800
+newmtl gewelf_zijbeuk_buiten_N_4_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_N_4_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_N_4_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_N_5
+Kd 0.910 0.878 0.800
+newmtl gewelf_zijbeuk_binnen_N_5_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_N_5_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_N_5_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_N_5
+Kd 0.910 0.878 0.800
+newmtl gewelf_zijbeuk_buiten_N_5_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_N_5_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_N_5_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_kooromgang_N_1
+Kd 0.910 0.878 0.800
+newmtl gewelf_kooromgang_N_1_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_kooromgang_N_1_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_kooromgang_N_2
+Kd 0.910 0.878 0.800
+newmtl gewelf_kooromgang_N_2_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_kooromgang_N_2_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_Z_1
+Kd 0.910 0.878 0.800
+newmtl gewelf_zijbeuk_binnen_Z_1_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_Z_1_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_Z_1
+Kd 0.910 0.878 0.800
+newmtl gewelf_zijbeuk_buiten_Z_1_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_Z_1_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_Z_2
+Kd 0.910 0.878 0.800
+newmtl gewelf_zijbeuk_binnen_Z_2_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_Z_2_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_Z_2_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_Z_2
+Kd 0.910 0.878 0.800
+newmtl gewelf_zijbeuk_buiten_Z_2_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_Z_2_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_Z_2_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_Z_3
+Kd 0.910 0.878 0.800
+newmtl gewelf_zijbeuk_binnen_Z_3_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_Z_3_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_Z_3_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_Z_3
+Kd 0.910 0.878 0.800
+newmtl gewelf_zijbeuk_buiten_Z_3_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_Z_3_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_Z_3_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_Z_4
+Kd 0.910 0.878 0.800
+newmtl gewelf_zijbeuk_binnen_Z_4_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_Z_4_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_Z_4_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_Z_4
+Kd 0.910 0.878 0.800
+newmtl gewelf_zijbeuk_buiten_Z_4_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_Z_4_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_Z_4_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_Z_5
+Kd 0.910 0.878 0.800
+newmtl gewelf_zijbeuk_binnen_Z_5_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_Z_5_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_binnen_Z_5_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_Z_5
+Kd 0.910 0.878 0.800
+newmtl gewelf_zijbeuk_buiten_Z_5_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_Z_5_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_zijbeuk_buiten_Z_5_gordelboog
+Kd 0.824 0.737 0.557
+newmtl gewelf_kooromgang_Z_1
+Kd 0.910 0.878 0.800
+newmtl gewelf_kooromgang_Z_1_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_kooromgang_Z_1_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_kooromgang_Z_2
+Kd 0.910 0.878 0.800
+newmtl gewelf_kooromgang_Z_2_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_kooromgang_Z_2_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_1
+Kd 0.910 0.878 0.800
+newmtl gewelf_kapel_1_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_1_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_1_rib_3
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_1_rib_4
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_2
+Kd 0.910 0.878 0.800
+newmtl gewelf_kapel_2_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_2_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_2_rib_3
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_2_rib_4
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_3
+Kd 0.910 0.878 0.800
+newmtl gewelf_kapel_3_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_3_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_3_rib_3
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_3_rib_4
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_4
+Kd 0.910 0.878 0.800
+newmtl gewelf_kapel_4_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_4_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_4_rib_3
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_4_rib_4
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_5
+Kd 0.910 0.878 0.800
+newmtl gewelf_kapel_5_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_5_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_5_rib_3
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_5_rib_4
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_6
+Kd 0.910 0.878 0.800
+newmtl gewelf_kapel_6_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_6_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_6_rib_3
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_6_rib_4
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_7
+Kd 0.910 0.878 0.800
+newmtl gewelf_kapel_7_rib
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_7_rib_2
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_7_rib_3
+Kd 0.824 0.737 0.557
+newmtl gewelf_kapel_7_rib_4
+Kd 0.824 0.737 0.557
+newmtl pijler_schip
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_kapiteel
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_2
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_2
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_3
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_3
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_4
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_4
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_kapiteel
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_2
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_2
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_3
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_3
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_4
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_4
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_2
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_kapiteel_2
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_5
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_5
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_6
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_6
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_7
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_7
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_8
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_8
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_2
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_kapiteel_2
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_5
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_5
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_6
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_6
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_7
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_7
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_8
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_8
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_3
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_kapiteel_3
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_9
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_9
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_10
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_10
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_11
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_11
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_12
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_12
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_3
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_kapiteel_3
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_9
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_9
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_10
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_10
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_11
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_11
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_12
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_12
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_4
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_kapiteel_4
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_13
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_13
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_14
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_14
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_15
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_15
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_16
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_16
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_4
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_kapiteel_4
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_13
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_13
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_14
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_14
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_15
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_15
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_16
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_16
+Kd 0.847 0.788 0.643
+newmtl vieringpijler
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_kapiteel
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalk
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalkkapiteel
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalk_2
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalkkapiteel_2
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalk_3
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalkkapiteel_3
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalk_4
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalkkapiteel_4
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_2
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_kapiteel_2
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalk_5
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalkkapiteel_5
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalk_6
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalkkapiteel_6
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalk_7
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalkkapiteel_7
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalk_8
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalkkapiteel_8
+Kd 0.847 0.788 0.643
+newmtl wandschalk_toren
+Kd 0.847 0.788 0.643
+newmtl koorpijler
+Kd 0.847 0.788 0.643
+newmtl koorpijler_kapiteel
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalk
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalkkapiteel
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalk_2
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalkkapiteel_2
+Kd 0.847 0.788 0.643
+newmtl koorpijler_2
+Kd 0.847 0.788 0.643
+newmtl koorpijler_kapiteel_2
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalk_3
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalkkapiteel_3
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalk_4
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalkkapiteel_4
+Kd 0.847 0.788 0.643
+newmtl koorpijler_3
+Kd 0.847 0.788 0.643
+newmtl koorpijler_kapiteel_3
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalk_5
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalkkapiteel_5
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalk_6
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalkkapiteel_6
+Kd 0.847 0.788 0.643
+newmtl transeptpijler
+Kd 0.847 0.788 0.643
+newmtl transeptpijler_kapiteel
+Kd 0.847 0.788 0.643
+newmtl transeptpijler_schalk
+Kd 0.847 0.788 0.643
+newmtl transeptpijler_schalkkapiteel
+Kd 0.847 0.788 0.643
+newmtl wandschalk_transept
+Kd 0.847 0.788 0.643
+newmtl wandschalk_transept_2
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_5
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_kapiteel_5
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_17
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_17
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_18
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_18
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_19
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_19
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_20
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_20
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_5
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_kapiteel_5
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_17
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_17
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_18
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_18
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_19
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_19
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_20
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_20
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_6
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_kapiteel_6
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_21
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_21
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_22
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_22
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_23
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_23
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_24
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_24
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_6
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_kapiteel_6
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_21
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_21
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_22
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_22
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_23
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_23
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_24
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_24
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_7
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_kapiteel_7
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_25
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_25
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_26
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_26
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_27
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_27
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_28
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_28
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_7
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_kapiteel_7
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_25
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_25
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_26
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_26
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_27
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_27
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_28
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_28
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_8
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_kapiteel_8
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_29
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_29
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_30
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_30
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_31
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_31
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalk_32
+Kd 0.847 0.788 0.643
+newmtl pijler_schip_schalkkapiteel_32
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_8
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_kapiteel_8
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_29
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_29
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_30
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_30
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_31
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_31
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalk_32
+Kd 0.847 0.788 0.643
+newmtl pijler_zijbeuk_schalkkapiteel_32
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_3
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_kapiteel_3
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalk_9
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalkkapiteel_9
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalk_10
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalkkapiteel_10
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalk_11
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalkkapiteel_11
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalk_12
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalkkapiteel_12
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_4
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_kapiteel_4
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalk_13
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalkkapiteel_13
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalk_14
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalkkapiteel_14
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalk_15
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalkkapiteel_15
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalk_16
+Kd 0.847 0.788 0.643
+newmtl vieringpijler_schalkkapiteel_16
+Kd 0.847 0.788 0.643
+newmtl wandschalk_toren_2
+Kd 0.847 0.788 0.643
+newmtl koorpijler_4
+Kd 0.847 0.788 0.643
+newmtl koorpijler_kapiteel_4
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalk_7
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalkkapiteel_7
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalk_8
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalkkapiteel_8
+Kd 0.847 0.788 0.643
+newmtl koorpijler_5
+Kd 0.847 0.788 0.643
+newmtl koorpijler_kapiteel_5
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalk_9
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalkkapiteel_9
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalk_10
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalkkapiteel_10
+Kd 0.847 0.788 0.643
+newmtl koorpijler_6
+Kd 0.847 0.788 0.643
+newmtl koorpijler_kapiteel_6
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalk_11
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalkkapiteel_11
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalk_12
+Kd 0.847 0.788 0.643
+newmtl koorpijler_schalkkapiteel_12
+Kd 0.847 0.788 0.643
+newmtl transeptpijler_2
+Kd 0.847 0.788 0.643
+newmtl transeptpijler_kapiteel_2
+Kd 0.847 0.788 0.643
+newmtl transeptpijler_schalk_2
+Kd 0.847 0.788 0.643
+newmtl transeptpijler_schalkkapiteel_2
+Kd 0.847 0.788 0.643
+newmtl wandschalk_transept_3
+Kd 0.847 0.788 0.643
+newmtl wandschalk_transept_4
+Kd 0.847 0.788 0.643
+newmtl pijler_koorsluiting
+Kd 0.847 0.788 0.643
+newmtl pijler_koorsluiting_kapiteel
+Kd 0.847 0.788 0.643
+newmtl pijler_koorsluiting_schalk
+Kd 0.847 0.788 0.643
+newmtl pijler_koorsluiting_schalkkapiteel
+Kd 0.847 0.788 0.643
+newmtl pijler_koorsluiting_2
+Kd 0.847 0.788 0.643
+newmtl pijler_koorsluiting_kapiteel_2
+Kd 0.847 0.788 0.643
+newmtl pijler_koorsluiting_schalk_2
+Kd 0.847 0.788 0.643
+newmtl pijler_koorsluiting_schalkkapiteel_2
+Kd 0.847 0.788 0.643
+newmtl trekbalk_schip
+Kd 0.478 0.353 0.227
+newmtl trekbalk_schip_2
+Kd 0.478 0.353 0.227
+newmtl trekbalk_schip_3
+Kd 0.478 0.353 0.227
+newmtl trekbalk_schip_4
+Kd 0.478 0.353 0.227
+newmtl trekbalk_koor
+Kd 0.478 0.353 0.227
+newmtl trekbalk_koor_2
+Kd 0.478 0.353 0.227
+newmtl trekbalk_koor_3
+Kd 0.478 0.353 0.227
+newmtl trekbalk_transept
+Kd 0.478 0.353 0.227
+newmtl trekstang_zijbeuk
+Kd 0.165 0.165 0.165
+newmtl trekstang_zijbeuk_2
+Kd 0.165 0.165 0.165
+newmtl trekstang_zijbeuk_3
+Kd 0.165 0.165 0.165
+newmtl trekstang_zijbeuk_4
+Kd 0.165 0.165 0.165
+newmtl trekbalk_transept_2
+Kd 0.478 0.353 0.227
+newmtl trekstang_zijbeuk_5
+Kd 0.165 0.165 0.165
+newmtl trekstang_zijbeuk_6
+Kd 0.165 0.165 0.165
+newmtl trekstang_zijbeuk_7
+Kd 0.165 0.165 0.165
+newmtl trekstang_zijbeuk_8
+Kd 0.165 0.165 0.165
+newmtl vieringbalk
+Kd 0.478 0.353 0.227
+newmtl vieringbalk_korbeel
+Kd 0.478 0.353 0.227
+newmtl vieringbalk_korbeel_2
+Kd 0.478 0.353 0.227
+newmtl vieringbalk_2
+Kd 0.478 0.353 0.227
+newmtl vieringbalk_korbeel_3
+Kd 0.478 0.353 0.227
+newmtl vieringbalk_korbeel_4
+Kd 0.478 0.353 0.227
+newmtl vloer
+Kd 0.725 0.698 0.627
+newmtl orgelgalerij
+Kd 0.478 0.353 0.227
+newmtl orgelgalerij_zuil
+Kd 0.478 0.353 0.227
+newmtl orgelgalerij_zuil_2
+Kd 0.478 0.353 0.227
+newmtl orgel_kas
+Kd 0.478 0.353 0.227
+newmtl orgel_toren
+Kd 0.478 0.353 0.227
+newmtl orgel_pijpen
+Kd 0.431 0.471 0.502
+newmtl orgel_beeld
+Kd 0.831 0.659 0.227
+newmtl orgel_toren_2
+Kd 0.478 0.353 0.227
+newmtl orgel_pijpen_2
+Kd 0.431 0.471 0.502
+newmtl orgel_beeld_2
+Kd 0.831 0.659 0.227
+newmtl orgel_toren_3
+Kd 0.478 0.353 0.227
+newmtl orgel_pijpen_3
+Kd 0.431 0.471 0.502
+newmtl orgel_beeld_3
+Kd 0.831 0.659 0.227
+newmtl rugwerk
+Kd 0.478 0.353 0.227
+newmtl rugwerk_pijpen
+Kd 0.431 0.471 0.502
+newmtl koorhek
+Kd 0.478 0.353 0.227
+newmtl koorhek_kroon
+Kd 0.478 0.353 0.227
+newmtl preekstoel_voet
+Kd 0.851 0.812 0.714
+newmtl preekstoel_kuip
+Kd 0.851 0.812 0.714
+newmtl klankbord
+Kd 0.851 0.812 0.714
+newmtl schipmuur_N_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl schipmuur_N_glas_1
+Kd 0.184 0.239 0.298
+newmtl schipmuur_N_maaswerk_2
+Kd 0.878 0.839 0.737
+newmtl schipmuur_N_glas_2
+Kd 0.184 0.239 0.298
+newmtl schipmuur_N_maaswerk_3
+Kd 0.878 0.839 0.737
+newmtl schipmuur_N_glas_3
+Kd 0.184 0.239 0.298
+newmtl schipmuur_N_maaswerk_4
+Kd 0.878 0.839 0.737
+newmtl schipmuur_N_glas_4
+Kd 0.184 0.239 0.298
+newmtl schipmuur_N_maaswerk_5
+Kd 0.878 0.839 0.737
+newmtl schipmuur_N_glas_5
+Kd 0.184 0.239 0.298
+newmtl schipmuur_Z_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl schipmuur_Z_glas_1
+Kd 0.184 0.239 0.298
+newmtl schipmuur_Z_maaswerk_2
+Kd 0.878 0.839 0.737
+newmtl schipmuur_Z_glas_2
+Kd 0.184 0.239 0.298
+newmtl schipmuur_Z_maaswerk_3
+Kd 0.878 0.839 0.737
+newmtl schipmuur_Z_glas_3
+Kd 0.184 0.239 0.298
+newmtl schipmuur_Z_maaswerk_4
+Kd 0.878 0.839 0.737
+newmtl schipmuur_Z_glas_4
+Kd 0.184 0.239 0.298
+newmtl schipmuur_Z_maaswerk_5
+Kd 0.878 0.839 0.737
+newmtl schipmuur_Z_glas_5
+Kd 0.184 0.239 0.298
+newmtl zijbeukmuur_N_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl zijbeukmuur_N_glas_1
+Kd 0.184 0.239 0.298
+newmtl zijbeukmuur_N_maaswerk_2
+Kd 0.878 0.839 0.737
+newmtl zijbeukmuur_N_glas_2
+Kd 0.184 0.239 0.298
+newmtl zijbeukmuur_N_maaswerk_3
+Kd 0.878 0.839 0.737
+newmtl zijbeukmuur_N_glas_3
+Kd 0.184 0.239 0.298
+newmtl zijbeukmuur_N_maaswerk_4
+Kd 0.878 0.839 0.737
+newmtl zijbeukmuur_N_glas_4
+Kd 0.184 0.239 0.298
+newmtl zijbeuk_westgevel_N_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl zijbeuk_westgevel_N_glas_1
+Kd 0.184 0.239 0.298
+newmtl zijbeuk_westgevel_N_maaswerk_2
+Kd 0.878 0.839 0.737
+newmtl zijbeuk_westgevel_N_glas_2
+Kd 0.184 0.239 0.298
+newmtl zijbeukmuur_Z_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl zijbeukmuur_Z_glas_1
+Kd 0.184 0.239 0.298
+newmtl zijbeukmuur_Z_maaswerk_2
+Kd 0.878 0.839 0.737
+newmtl zijbeukmuur_Z_glas_2
+Kd 0.184 0.239 0.298
+newmtl zijbeukmuur_Z_maaswerk_3
+Kd 0.878 0.839 0.737
+newmtl zijbeukmuur_Z_glas_3
+Kd 0.184 0.239 0.298
+newmtl zijbeukmuur_Z_maaswerk_4
+Kd 0.878 0.839 0.737
+newmtl zijbeukmuur_Z_glas_4
+Kd 0.184 0.239 0.298
+newmtl zijbeuk_westgevel_Z_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl zijbeuk_westgevel_Z_glas_1
+Kd 0.184 0.239 0.298
+newmtl zijbeuk_westgevel_Z_maaswerk_2
+Kd 0.878 0.839 0.737
+newmtl zijbeuk_westgevel_Z_glas_2
+Kd 0.184 0.239 0.298
+newmtl portaal_N_blindtracering
+Kd 0.878 0.839 0.737
+newmtl portaal_N_bovenlicht
+Kd 0.184 0.239 0.298
+newmtl portaal_Z_blindtracering
+Kd 0.878 0.839 0.737
+newmtl portaal_Z_bovenlicht
+Kd 0.184 0.239 0.298
+newmtl transeptgevel_N_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl transeptgevel_N_glas_1
+Kd 0.184 0.239 0.298
+newmtl transept_N_west_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl transept_N_west_glas_1
+Kd 0.184 0.239 0.298
+newmtl transept_N_west_maaswerk_2
+Kd 0.878 0.839 0.737
+newmtl transept_N_west_glas_2
+Kd 0.184 0.239 0.298
+newmtl transept_N_oost_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl transept_N_oost_glas_1
+Kd 0.184 0.239 0.298
+newmtl transept_N_oost_maaswerk_2
+Kd 0.878 0.839 0.737
+newmtl transept_N_oost_glas_2
+Kd 0.184 0.239 0.298
+newmtl transept_N_oost_maaswerk_3
+Kd 0.878 0.839 0.737
+newmtl transept_N_oost_glas_3
+Kd 0.184 0.239 0.298
+newmtl transeptgevel_Z_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl transeptgevel_Z_glas_1
+Kd 0.184 0.239 0.298
+newmtl transept_Z_west_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl transept_Z_west_glas_1
+Kd 0.184 0.239 0.298
+newmtl transept_Z_west_maaswerk_2
+Kd 0.878 0.839 0.737
+newmtl transept_Z_west_glas_2
+Kd 0.184 0.239 0.298
+newmtl transept_Z_oost_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl transept_Z_oost_glas_1
+Kd 0.184 0.239 0.298
+newmtl transept_Z_oost_maaswerk_2
+Kd 0.878 0.839 0.737
+newmtl transept_Z_oost_glas_2
+Kd 0.184 0.239 0.298
+newmtl transept_Z_oost_maaswerk_3
+Kd 0.878 0.839 0.737
+newmtl transept_Z_oost_glas_3
+Kd 0.184 0.239 0.298
+newmtl koormuur_N_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl koormuur_N_glas_1
+Kd 0.184 0.239 0.298
+newmtl koormuur_N_maaswerk_2
+Kd 0.878 0.839 0.737
+newmtl koormuur_N_glas_2
+Kd 0.184 0.239 0.298
+newmtl koormuur_N_maaswerk_3
+Kd 0.878 0.839 0.737
+newmtl koormuur_N_glas_3
+Kd 0.184 0.239 0.298
+newmtl koormuur_Z_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl koormuur_Z_glas_1
+Kd 0.184 0.239 0.298
+newmtl koormuur_Z_maaswerk_2
+Kd 0.878 0.839 0.737
+newmtl koormuur_Z_glas_2
+Kd 0.184 0.239 0.298
+newmtl koormuur_Z_maaswerk_3
+Kd 0.878 0.839 0.737
+newmtl koormuur_Z_glas_3
+Kd 0.184 0.239 0.298
+newmtl koorsluiting_1_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl koorsluiting_1_glas_1
+Kd 0.184 0.239 0.298
+newmtl koorsluiting_2_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl koorsluiting_2_glas_1
+Kd 0.184 0.239 0.298
+newmtl koorsluiting_3_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl koorsluiting_3_glas_1
+Kd 0.184 0.239 0.298
+newmtl kooromgang_N_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl kooromgang_N_glas_1
+Kd 0.184 0.239 0.298
+newmtl kooromgang_N_maaswerk_2
+Kd 0.878 0.839 0.737
+newmtl kooromgang_N_glas_2
+Kd 0.184 0.239 0.298
+newmtl kooromgang_Z_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl kooromgang_Z_glas_1
+Kd 0.184 0.239 0.298
+newmtl kooromgang_Z_maaswerk_2
+Kd 0.878 0.839 0.737
+newmtl kooromgang_Z_glas_2
+Kd 0.184 0.239 0.298
+newmtl kapel_1_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl kapel_1_glas_1
+Kd 0.184 0.239 0.298
+newmtl kapel_2_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl kapel_2_glas_1
+Kd 0.184 0.239 0.298
+newmtl kapel_3_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl kapel_3_glas_1
+Kd 0.184 0.239 0.298
+newmtl kapel_4_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl kapel_4_glas_1
+Kd 0.184 0.239 0.298
+newmtl kapel_5_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl kapel_5_glas_1
+Kd 0.184 0.239 0.298
+newmtl kapel_6_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl kapel_6_glas_1
+Kd 0.184 0.239 0.298
+newmtl kapel_7_maaswerk_1
+Kd 0.878 0.839 0.737
+newmtl kapel_7_glas_1
+Kd 0.184 0.239 0.298
+newmtl traptoren_venstertje
+Kd 0.184 0.239 0.298
+newmtl traptoren_venstertje_2
+Kd 0.184 0.239 0.298
+newmtl traptoren_venstertje_3
+Kd 0.184 0.239 0.298

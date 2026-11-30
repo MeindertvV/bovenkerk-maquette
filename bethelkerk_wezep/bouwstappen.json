@@ -1,0 +1,138 @@
+[
+ {
+  "stap": 1,
+  "titel": "Grondplaat en kerkzaal (vier muren)",
+  "subassemblages": [
+   "Kerkzaal"
+  ],
+  "onderdelen": [
+   "036 grondplaat",
+   "037 zaal zuidwestmuur",
+   "038 zaal noordwestmuur",
+   "039 zaal noordoostmuur",
+   "040 zaal zuidoostmuur"
+  ]
+ },
+ {
+  "stap": 2,
+  "titel": "Aanbouw (muren in een ketting) en de pijlers bij de westhoek",
+  "subassemblages": [
+   "Aanbouw"
+  ],
+  "onderdelen": [
+   "055 aanbouw zuidwest",
+   "056 aanbouw zuidoost",
+   "057 aanbouw noordoost",
+   "058 aanbouw portaalwand",
+   "059 aanbouw entreegevel",
+   "060 aanbouw noordwest 1",
+   "061 aanbouw raamgevel",
+   "062 aanbouw noordwest 2",
+   "093 pijler 1",
+   "094 pijler 2",
+   "095 pijler 3"
+  ]
+ },
+ {
+  "stap": 3,
+  "titel": "Interieur: podium, preekstoel, orgel en banken",
+  "subassemblages": [],
+  "onderdelen": [
+   "065 podium voorkant",
+   "066 podium zijkant zuidwest",
+   "067 podium zijkant noordoost",
+   "068 podium vloer",
+   "069 preekstoel",
+   "070 wit paneel",
+   "071 orgel front",
+   "072 orgel zijkant zuidwest",
+   "073 orgel zijkant noordoost",
+   "074 orgel kap",
+   "075 orgelbank",
+   "076 bank 01",
+   "077 bank 02",
+   "078 bank 03",
+   "079 bank 04",
+   "080 bank 05",
+   "081 bank 06",
+   "082 bank 07",
+   "083 bank 08",
+   "084 bank 09",
+   "085 bank 10",
+   "086 bank 11",
+   "087 bank 12",
+   "088 bank 13",
+   "089 bank 14",
+   "090 bank 15",
+   "091 kerkenraadsbank 1",
+   "092 kerkenraadsbank 2"
+  ]
+ },
+ {
+  "stap": 4,
+  "titel": "Daken van de aanbouw (afneembaar)",
+  "subassemblages": [],
+  "onderdelen": [
+   "063 dak aanbouw zuidoost",
+   "064 dak aanbouw noordoost"
+  ]
+ },
+ {
+  "stap": 5,
+  "titel": "De kap: in de hand gebouwd en er als geheel op gezet (afneembaar)",
+  "subassemblages": [
+   "Kap"
+  ],
+  "onderdelen": [
+   "001 mansard NW",
+   "002 mansard ZO",
+   "003 mansard ZW strook 1",
+   "004 mansard ZW strook 2",
+   "005 mansard ZW strook 3",
+   "006 mansard ZW strook 4",
+   "007 mansard ZW strook 5",
+   "008 mansard ZW strook 6",
+   "009 mansard NO strook 1",
+   "010 mansard NO strook 2",
+   "011 mansard NO strook 3",
+   "012 mansard NO strook 4",
+   "013 mansard NO strook 5",
+   "014 mansard NO strook 6",
+   "015 dakkapel NO 1 wang W",
+   "016 dakkapel NO 1 wang O",
+   "017 dakkapel NO 2 wang W",
+   "018 dakkapel NO 2 wang O",
+   "019 dakkapel NO 3 wang W",
+   "020 dakkapel NO 3 wang O",
+   "021 dakkapel NO 4 wang W",
+   "022 dakkapel NO 4 wang O",
+   "023 dakkapel NO 5 wang W",
+   "024 dakkapel NO 5 wang O",
+   "025 dakkapel ZW 1 wang W",
+   "026 dakkapel ZW 1 wang O",
+   "027 dakkapel ZW 2 wang W",
+   "028 dakkapel ZW 2 wang O",
+   "029 dakkapel ZW 3 wang W",
+   "030 dakkapel ZW 3 wang O",
+   "031 dakkapel ZW 4 wang W",
+   "032 dakkapel ZW 4 wang O",
+   "033 dakkapel ZW 5 wang W",
+   "034 dakkapel ZW 5 wang O",
+   "035 dekplaat",
+   "041 dakkapel NO 1 voorkant",
+   "042 dakkapel NO 2 voorkant",
+   "043 dakkapel NO 3 voorkant",
+   "044 dakkapel NO 4 voorkant",
+   "045 dakkapel NO 5 voorkant",
+   "046 dakkapel ZW 1 voorkant",
+   "047 dakkapel ZW 2 voorkant",
+   "048 dakkapel ZW 3 voorkant",
+   "049 dakkapel ZW 4 voorkant",
+   "050 dakkapel ZW 5 voorkant",
+   "051 kapspant 1",
+   "052 kapspant 2",
+   "053 kapspant noordwest",
+   "054 kapspant zuidoost"
+  ]
+ }
+]

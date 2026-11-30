@@ -1,0 +1,26 @@
+# Geheimen
+.env
+.env.*
+!.env.example
+*.key
+.claude/settings.local.json
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# Overig
+node_modules/
+*.bak
+.wrangler/
+Thumbs.db
+desktop.ini
+
+# eigen repo
+brickify/
+# grote uitvoer (>20 MB) en gegenereerd
+lego/uit/
+bovenkerk_maquette.step
+detail/bovenkerk_detail.step
+rapport.html
